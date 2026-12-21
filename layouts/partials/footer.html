@@ -39,6 +39,9 @@
       <strong>{{ i18n "footer_company" | default "Company" }}</strong>
       <ul>
         <li><a href="{{ "/custom-toy-oem/" | absLangURL }}">{{ i18n "cat_oem" | default "Custom Toy OEM" }}</a></li>
+        {{- if eq site.Language.Lang "en" }}
+        <li><a href="{{ "/markets/" | absLangURL }}">Markets</a></li>
+        {{- end }}
         <li><a href="{{ "/about/" | absLangURL }}">{{ i18n "footer_about" | default "About us" }}</a></li>
         <li><a href="{{ "/contact/" | absLangURL }}">{{ i18n "contact_us" | default "Contact" }}</a></li>
       </ul>

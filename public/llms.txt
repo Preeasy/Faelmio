@@ -161,6 +161,23 @@ Pet toys
 - Toy safety testing cost and timeline (EN71, ASTM F963, CPSIA, EN 62115; lab quotes, retest triggers):
   https://www.faelmio.com/blog/toy-safety-testing-cost-timeline/
 
+## Market guides
+
+- Toy import markets overview (US, UK, Germany, France, Japan, Korea):
+  https://www.faelmio.com/markets/
+- United States: CPC, ASTM F963, CPSIA, Section 301, Amazon FBA:
+  https://www.faelmio.com/markets/united-states/
+- United Kingdom: CE or UKCA, UK responsible person, 20% VAT, Amazon UK:
+  https://www.faelmio.com/markets/united-kingdom/
+- Germany: CE, GPSR, LUCID packaging registration, ElektroG, 19% VAT, Amazon.de:
+  https://www.faelmio.com/markets/germany/
+- France: CE, GPSR, Triman, AGEC EPR, French language rules, 20% VAT, Amazon.fr:
+  https://www.faelmio.com/markets/france/
+- Japan: ST Mark, PSE, 10% consumption tax, JAN code, Amazon.co.jp:
+  https://www.faelmio.com/markets/japan/
+- South Korea: KC certification, 10% VAT, Korea-China FTA, Coupang:
+  https://www.faelmio.com/markets/south-korea/
+
 ## Policies and languages
 
 - Privacy policy: https://www.faelmio.com/privacy/

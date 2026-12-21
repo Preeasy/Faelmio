@@ -36,7 +36,7 @@
     (dict "@type" "ListItem" "position" 1 "name" (site.Title) "item" $home)
   }}
   {{- if and .Parent (eq .Parent.Kind "section") }}
-    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" 2 "name" (i18n "products" | default "Products") "item" (printf "%s/toys/" $home)) }}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" 2 "name" .Parent.Title "item" .Parent.Permalink) }}
     {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink) }}
   {{- else }}
     {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" 2 "name" .Title "item" .Permalink) }}
@@ -57,6 +57,15 @@
     "image" $orgImage
     "inLanguage" site.Language.LanguageCode
   ) }}
+  {{- end }}
+  {{- if and .IsPage (eq .Section "markets") }}
+  {{- with .Params.faq }}
+  {{- $items := slice }}
+  {{- range . }}
+    {{- $items = $items | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" .a)) }}
+  {{- end }}
+  {{- $graph = $graph | append (dict "@type" "FAQPage" "@id" (printf "%s#faq" $.Permalink) "mainEntity" $items) }}
+  {{- end }}
   {{- end }}
 {{- end }}
 <script type="application/ld+json">

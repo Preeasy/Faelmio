@@ -51,13 +51,17 @@ name = "OEM Service"
 url = "/custom-toy-oem/"
 weight = 3
 [[Languages.en.menu.main]]
+name = "Markets"
+url = "/markets/"
+weight = 4
+[[Languages.en.menu.main]]
 name = "About"
 url = "/about/"
-weight = 4
+weight = 5
 [[Languages.en.menu.main]]
 name = "Contact"
 url = "/contact/"
-weight = 5
+weight = 6
 
 [Languages.es]
 languageName = "Español"
