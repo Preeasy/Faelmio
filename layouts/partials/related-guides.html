@@ -1,0 +1,37 @@
+{{- $path := .RelPermalink -}}
+{{- $guides := slice -}}
+{{- if strings.Contains $path "/quality-compliance/" -}}
+  {{- $guides = slice
+    (dict "url" "/blog/toy-safety-testing-cost-timeline/" "title" (i18n "guide_testing_cost" | default "Toy Safety Testing: Real Costs and Timelines for 2027"))
+    (dict "url" "/blog/en71-astm-gpsr-toy-compliance/" "title" (i18n "guide_standards" | default "EN71, ASTM F963 and GPSR: Which Toy Certificate You Need Where"))
+  -}}
+{{- else if strings.Contains $path "/custom-toy-oem/" -}}
+  {{- $guides = slice
+    (dict "url" "/blog/toy-mold-tooling-cost-china/" "title" (i18n "guide_mold_cost" | default "Toy Mold and Tooling Costs in China: What You Actually Pay"))
+    (dict "url" "/blog/toy-safety-testing-cost-timeline/" "title" (i18n "guide_testing_cost" | default "Toy Safety Testing: Real Costs and Timelines for 2027"))
+  -}}
+{{- else if strings.Contains $path "/shipping-logistics/" -}}
+  {{- $guides = slice
+    (dict "url" "/blog/chinese-new-year-2027-toy-production-cutoffs/" "title" (i18n "guide_cny_cutoff" | default "Chinese New Year 2027: Toy Production and Shipping Cutoffs"))
+    (dict "url" "/blog/toy-landed-cost-calculation/" "title" (i18n "guide_landed_cost" | default "Toy Landed Cost: The 9 Costs Buyers Forget"))
+  -}}
+{{- else if strings.Contains $path "/how-to-order/" -}}
+  {{- $guides = slice
+    (dict "url" "/blog/chinese-new-year-2027-toy-production-cutoffs/" "title" (i18n "guide_cny_cutoff" | default "Chinese New Year 2027: Toy Production and Shipping Cutoffs"))
+    (dict "url" "/blog/toy-factory-payment-terms/" "title" (i18n "guide_payment_terms" | default "Payment Terms with Chinese Toy Factories: T/T, L/C, and When to Walk Away"))
+  -}}
+{{- end -}}
+{{- with $guides }}
+<section class="related-guides">
+  <div class="container static-body">
+    <div class="post-content md-content static-prose">
+    <h2>{{ i18n "related_guides" | default "Related guides" }}</h2>
+    <ul class="related-guides-list">
+      {{- range . }}
+      <li><a href="{{ .url | relLangURL }}">{{ .title }}</a></li>
+      {{- end }}
+    </ul>
+    </div>
+  </div>
+</section>
+{{- end }}
