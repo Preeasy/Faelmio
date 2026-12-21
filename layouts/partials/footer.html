@@ -1,3 +1,6 @@
+{{- if eq site.Language.Lang "de" -}}
+{{- partial "footer_de.html" . -}}
+{{- else -}}
 {{- $c := site.Params.contact -}}
 <footer class="footer custom-footer site-footer">
   <div class="footer-cta">
@@ -132,3 +135,4 @@ document.querySelectorAll("img").forEach(function (img) {
   img.addEventListener("error", function () { faelMarkMissing(img); });
 });
 </script>
+{{- end -}}

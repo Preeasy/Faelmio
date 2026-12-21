@@ -87,7 +87,7 @@
             {{- end }}
             {{- end }}
 
-            <li><a href="{{ "/contact/" | absLangURL }}" class="nav-cta">{{ i18n "nav_cta" | default "Get a Quote" }}</a></li>
+            <li><a href="{{ site.Params.contact_url | default ("/contact/" | absLangURL) }}" class="nav-cta">{{ i18n "nav_cta" | default "Get a Quote" }}</a></li>
 
             {{- if hugo.IsMultilingual }}
             <li>

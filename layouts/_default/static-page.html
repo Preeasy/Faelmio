@@ -40,7 +40,7 @@
       <h2>{{ with .Params.cta_title }}{{ . }}{{ else }}{{ i18n "static_cta_title" | default "Questions about compliance, shipping or payment?" }}{{ end }}</h2>
       <p>{{ with .Params.cta_sub }}{{ . }}{{ else }}{{ i18n "static_cta_sub" | default "Send us the SKU or product you're evaluating and we'll reply with the exact documents, costs and lead times within 24 hours." }}{{ end }}</p>
       <div class="cta-actions">
-        <a class="btn btn-primary" href="{{ "/contact/" | absLangURL }}">{{ i18n "nav_cta" | default "Get a Quote" }}</a>
+        <a class="btn btn-primary" href="{{ site.Params.contact_url | default ("/contact/" | absLangURL) }}">{{ i18n "nav_cta" | default "Get a Quote" }}</a>
         <a class="btn btn-secondary" href="https://wa.me/{{ site.Params.contact.whatsapp | default "8618257499725" }}" target="_blank" rel="noopener">{{ i18n "chat_whatsapp" | default "Chat on WhatsApp" }}</a>
       </div>
     </div>

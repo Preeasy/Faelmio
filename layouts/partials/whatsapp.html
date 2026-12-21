@@ -10,7 +10,7 @@
   <a class="email-panel-addr" href="mailto:{{ $email }}?subject={{ "Toy sourcing inquiry" | urlquery }}">{{ $email }}</a>
   <div class="email-panel-actions">
     <button type="button" class="email-panel-copy" data-copy="{{ $email }}">{{ i18n "copy_email" | default "Copy address" }}</button>
-    <a class="email-panel-link" href="{{ "/contact/" | relLangURL }}">{{ i18n "use_contact_form" | default "Use the form" }} →</a>
+    <a class="email-panel-link" href="{{ site.Params.contact_url | default ("/contact/" | relLangURL) }}">{{ i18n "use_contact_form" | default "Use the form" }} →</a>
   </div>
   <p class="email-panel-hint">{{ i18n "email_panel_hint" | default "No mail app? Copy the address and write to us, or use the contact form." }}</p>
 </div>

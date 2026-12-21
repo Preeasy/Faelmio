@@ -171,6 +171,8 @@ Pet toys
   https://www.faelmio.com/markets/united-kingdom/
 - Germany: CE, GPSR, LUCID packaging registration, ElektroG, 19% VAT, Amazon.de:
   https://www.faelmio.com/markets/germany/
+- Germany (Deutsch): CE, GPSR, LUCID, ElektroG, 19 % MwSt., Amazon.de:
+  https://www.faelmio.com/de/markets/germany/
 - France: CE, GPSR, Triman, AGEC EPR, French language rules, 20% VAT, Amazon.fr:
   https://www.faelmio.com/markets/france/
 - Japan: ST Mark, PSE, 10% consumption tax, JAN code, Amazon.co.jp:

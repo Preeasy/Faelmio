@@ -179,6 +179,37 @@ weight = 5
 [Languages.ko.params]
 description = "B2B 바이어를 위한 이우 완구 소싱 에이전트. OEM 생산, AQL 품질 검사, 혼재 작업과 EU·미국·중남미·일본 DDP 배송을 지원합니다."
 
+[Languages.de]
+languageName = "Deutsch"
+languageCode = "de-de"
+weight = 6
+title = "Spielzeugbeschaffung aus China für den deutschen Markt | Faelmio"
+[Languages.de.menu]
+[[Languages.de.menu.main]]
+name = "Startseite"
+url = "https://www.faelmio.com/de/"
+weight = 1
+[[Languages.de.menu.main]]
+name = "Deutscher Markt"
+url = "https://www.faelmio.com/de/markets/germany/"
+weight = 2
+[[Languages.de.menu.main]]
+name = "Produkte"
+url = "https://www.faelmio.com/toys/"
+weight = 3
+[[Languages.de.menu.main]]
+name = "Über uns"
+url = "https://www.faelmio.com/about/"
+weight = 4
+[[Languages.de.menu.main]]
+name = "Kontakt"
+url = "https://www.faelmio.com/contact/"
+weight = 5
+
+[Languages.de.params]
+description = "Spielzeugbeschaffung und Import nach Deutschland: OEM-Fertigung, AQL-Qualitätskontrolle, CE- und GPSR-Dokumentation sowie DDP-Lieferung."
+contact_url = "https://www.faelmio.com/contact/"
+
 [params]
 env = "production"
 title = "Faelmio | Toy Sourcing Agent"

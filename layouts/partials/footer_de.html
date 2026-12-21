@@ -1,0 +1,112 @@
+{{- $c := site.Params.contact -}}
+<footer class="footer custom-footer site-footer">
+  <div class="footer-cta">
+    <div class="footer-cta-copy">
+      <p class="footer-eyebrow">Projekt starten</p>
+      <h2>Ihre nächste Spielzeuglinie beginnt hier.</h2>
+      <p>Senden Sie uns eine Skizze, ein Muster oder einen Zielpreis — Sie erhalten innerhalb von 24 Stunden kalkulierte Optionen.</p>
+    </div>
+    <div class="footer-cta-actions">
+      <a class="footer-btn footer-btn-primary" href="https://www.faelmio.com/contact/">Angebot anfordern</a>
+      <a class="footer-btn footer-btn-ghost" href="https://wa.me/{{ $c.whatsapp }}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="footer-grid">
+    <div class="footer-col footer-brand">
+      <a href="{{ "/de/" | absLangURL }}" class="footer-logo" aria-label="Faelmio Startseite">
+        <img src="{{ "images/brand/logo-faelmio-white.svg" | relURL }}" alt="Faelmio" width="128" height="32" loading="lazy" decoding="async">
+      </a>
+      <p>Spielzeug-Sourcing-Agent mit Sitz in Yiwu, China — OEM-Entwicklung, AQL-Qualitätskontrolle, Konsolidierung und DDP-Versand für B2B-Käufer.</p>
+      <div class="footer-certs">
+        <span>CE</span><span>EN71</span><span>ASTM</span><span>CPSIA</span><span>GPSR</span>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <strong>Deutscher Markt</strong>
+      <ul>
+        <li><a href="{{ "/de/markets/germany/" | absLangURL }}">Marktleitfaden Deutschland</a></li>
+        <li><a href="https://www.faelmio.com/markets/">Alle Märkte (EN)</a></li>
+        <li><a href="https://www.faelmio.com/markets/united-states/">USA (EN)</a></li>
+        <li><a href="https://www.faelmio.com/markets/united-kingdom/">UK (EN)</a></li>
+        <li><a href="https://www.faelmio.com/markets/france/">Frankreich (EN)</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <strong>Unternehmen</strong>
+      <ul>
+        <li><a href="https://www.faelmio.com/custom-toy-oem/">OEM-Service (EN)</a></li>
+        <li><a href="https://www.faelmio.com/about/">Über uns (EN)</a></li>
+        <li><a href="https://www.faelmio.com/contact/">Kontakt (EN)</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <strong>Ressourcen</strong>
+      <ul>
+        <li><a href="https://www.faelmio.com/blog/">Blog (EN)</a></li>
+        <li><a href="https://www.faelmio.com/quality-compliance/">Qualität &amp; Compliance (EN)</a></li>
+        <li><a href="https://www.faelmio.com/shipping-logistics/">Versand &amp; Logistik (EN)</a></li>
+        <li><a href="https://www.faelmio.com/how-to-order/">Bestellablauf (EN)</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col footer-contact">
+      <strong>Kontakt</strong>
+      <ul>
+        <li><span class="fi">WA</span><a href="https://wa.me/{{ $c.whatsapp }}" target="_blank" rel="noopener noreferrer">{{ $c.phone_display }}</a></li>
+        <li><span class="fi">@</span><a href="mailto:{{ $c.email }}">{{ $c.email }}</a></li>
+        <li><span class="fi">⌖</span>{{ $c.address }}</li>
+        <li><span class="fi">◷</span>Mo–Sa · Antwort innerhalb von 24 h (GMT+8)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-trust">
+    <div><strong>13 Jahre</strong><span>Yiwu-Sourcing-Erfahrung</span></div>
+    <div><strong>AQL II</strong><span>Vorversandinspektion</span></div>
+    <div><strong>DDP</strong><span>Tür-zu-Tür-Lieferung</span></div>
+    <div><strong>500 Stk.</strong><span>Niedrige MOQ für neue Marken</span></div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© {{ now.Year }} {{ site.Params.label.text | default "Faelmio" }}. Alle Rechte vorbehalten.</span>
+    <span class="footer-markets">Für Käufer in EU · USA · Lateinamerika · Japan</span>
+    <span class="footer-credit">Powered by <a href="https://gohugo.io/" rel="noopener" target="_blank">Hugo</a></span>
+  </div>
+</footer>
+<script>
+(function () {
+  var t = document.querySelector(".lang-toggle"), m = document.querySelector(".lang-menu");
+  if (t && m) {
+    t.addEventListener("click", function (e) {
+      e.stopPropagation();
+      m.classList.toggle("open");
+      t.setAttribute("aria-expanded", m.classList.contains("open") ? "true" : "false");
+    });
+    document.addEventListener("click", function () {
+      m.classList.remove("open");
+      t.setAttribute("aria-expanded", "false");
+    });
+  }
+})();
+</script>
+<script>
+function faelMarkMissing(img) {
+  var fb = img.getAttribute("data-fallback");
+  if (fb && img.src.indexOf(fb) === -1) {
+    img.removeAttribute("data-fallback");
+    img.src = fb;
+    return;
+  }
+  img.classList.add("img-missing");
+  var card = img.closest(".cat-card, .hero-visual, .post-cover, .product-card, .pdp-related-card");
+  if (card) card.classList.add("img-missing-parent");
+}
+document.querySelectorAll("img").forEach(function (img) {
+  if (img.complete && img.naturalWidth === 0) faelMarkMissing(img);
+  img.addEventListener("error", function () { faelMarkMissing(img); });
+});
+</script>
