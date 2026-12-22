@@ -1,6 +1,6 @@
 ---
-title: "Contact"
-description: "Send your toy sourcing inquiry, OEM quotation request to our Yiwu team."
+title: "Contact Faelmio: Toy Sourcing Quote in 24 Hours"
+description: "Send your toy sourcing inquiry, OEM quotation request or product idea to our Yiwu team. You get costs, MOQ and lead times within 24 hours."
 ---
 Send your inquiry with product pictures, target MOQ and specifications. We reply within 24 hours.
 

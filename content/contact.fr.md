@@ -1,6 +1,6 @@
 ---
-title: "Contact"
-description: "Envoyez votre demande de sourcing de jouets ou de devis OEM à notre équipe de Yiwu."
+title: "Contact : devis de jouets sous 24 heures"
+description: "Envoyez votre demande de sourcing, de devis OEM ou votre idée de produit à notre équipe de Yiwu. Vous recevez coûts, MOQ et délais sous 24 heures."
 ---
 Envoyez votre demande avec photos produit, MOQ cible et spécifications. Nous répondons sous 24 heures.
 

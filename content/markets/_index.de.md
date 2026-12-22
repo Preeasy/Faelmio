@@ -1,5 +1,5 @@
 ---
-title: "Märkte"
+title: "Märkte: Spielzeugimport nach Deutschland"
 description: "Marktleitfäden für Spielzeugimporte: Compliance, Zoll, Mehrwertsteuer und Marktplatzanforderungen nach Zielland."
 layout: static-page
 eyebrow: "Märkte"

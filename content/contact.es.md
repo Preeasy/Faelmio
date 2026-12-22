@@ -1,6 +1,6 @@
 ---
-title: "Contacto"
-description: "Envíe su consulta de abastecimiento de juguetes o solicitud de cotización OEM a nuestro equipo."
+title: "Contacto: cotización de juguetes en 24 horas"
+description: "Envíe su consulta de abastecimiento, solicitud de cotización OEM o idea de producto a nuestro equipo de Yiwu. Recibirá costes, MOQ y plazos en 24 horas."
 ---
 Envíe su consulta con fotos de productos, MOQ objetivo y especificaciones. Respondemos en 24 horas.
 
