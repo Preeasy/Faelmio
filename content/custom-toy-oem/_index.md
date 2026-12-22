@@ -1,6 +1,6 @@
 ---
 title: "Custom Toy OEM Manufacturer — From Sketch to Shelf"
-description: "Full-service custom toy OEM manufacturer in Yiwu: 3D design, prototyping, tooling, sampling, mass production of plush, plastic, water and electronic toys, AQL QC and DDP delivery."
+description: "Custom toy OEM manufacturer in Yiwu: 3D design, prototyping, tooling, sampling, mass production, AQL QC and DDP delivery."
 cover:
   image: "/images/oem/oem-process.webp"
 oem:
