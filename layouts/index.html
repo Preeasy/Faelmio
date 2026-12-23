@@ -43,6 +43,16 @@
   </div>
 </section>
 
+{{- if .Content }}
+<section class="home-section tight" id="about-faelmio">
+  <div class="container">
+    <div class="home-intro">
+      {{- .Content -}}
+    </div>
+  </div>
+</section>
+{{- end }}
+
 <!-- ==================== CATEGORIES ==================== -->
 <section class="home-section" id="categories">
   <div class="container">
