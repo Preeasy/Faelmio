@@ -51,7 +51,7 @@
     </div>
 
     {{- $res := slice }}
-    {{- range (slice "/quality-compliance/" "/shipping-logistics/" "/how-to-order/" "/privacy/" "/terms/") }}
+    {{- range (slice "/quality-compliance/" "/shipping-logistics/" "/how-to-order/" "/glossary/" "/compare/" "/privacy/" "/terms/") }}
       {{- with site.GetPage . }}
         {{- $res = $res | append (dict "p" . "key" $.RelPermalink) }}
       {{- end }}
@@ -69,6 +69,8 @@
         {{- if in .p.RelPermalink "quality-compliance" }}{{ $label = i18n "footer_quality" | default "Quality & compliance" }}
         {{- else if in .p.RelPermalink "shipping-logistics" }}{{ $label = i18n "footer_shipping" | default "Shipping & logistics" }}
         {{- else if in .p.RelPermalink "how-to-order" }}{{ $label = i18n "footer_order" | default "How to order" }}
+        {{- else if in .p.RelPermalink "glossary" }}{{ $label = i18n "footer_glossary" | default "Glossary" }}
+        {{- else if in .p.RelPermalink "compare" }}{{ $label = i18n "footer_compare" | default "Comparisons" }}
         {{- else if in .p.RelPermalink "privacy" }}{{ $label = i18n "footer_privacy" | default "Privacy policy" }}
         {{- else }}{{ $label = i18n "footer_terms" | default "Terms of service" }}{{ end }}
         <li><a href="{{ .p.RelPermalink }}">{{ $label }}</a></li>

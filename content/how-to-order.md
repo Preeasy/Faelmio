@@ -174,3 +174,9 @@ Yes — and we will tell you if the factory behind that listing is one we alread
 ### What if I need a product that doesn't exist yet?
 
 That is the OEM process: concept, drawing, tooling, prototype, approval, production. See [custom toy OEM](/custom-toy-oem/).
+
+## Related guides
+
+- [What MOQ means in toy sourcing](/glossary/moq/)
+- [CPC certificate explained](/glossary/cpc-certificate/)
+- [Six-market import comparison](/compare/toy-import-markets-comparison/)

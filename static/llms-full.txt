@@ -1,0 +1,407 @@
+# Faelmio — Full Site Index
+
+> Toy sourcing, OEM manufacturing, compliance and import guides for B2B buyers.
+> Base URL: https://www.faelmio.com
+
+## What Is AQL Inspection? Definition and Levels
+https://www.faelmio.com/glossary/aql-inspection/
+AQL inspection explained for toy importers: what the Acceptable Quality Limit means, how sample sizes and levels work, and which AQL to put into a PO.
+Sections: How is the sample size decided?; What happens during an inspection?; Which AQL should a toy purchase order specify?; FAQ
+
+## What Is GPSR? The EU General Product Safety Regulation
+https://www.faelmio.com/glossary/gpsr/
+GPSR explained for toy importers: the EU rule in force since 13 December 2024, the responsible person, traceability, and the technical file you must hold.
+Sections: What does GPSR require for a toy SKU?; Who is the EU responsible person?; How does GPSR sit alongside CE and EN 71?; FAQ
+
+## Toy Sourcing Glossary: AQL, FOB, DDP, MOQ, CPC and GPSR
+https://www.faelmio.com/glossary/
+Plain-English definitions of the six terms that decide a toy order: AQL inspection, FOB, DDP, MOQ, CPC certificates and the EU GPSR, with buyer notes.
+Sections: What do the six terms mean?; In what order should you use them?; Which related guides go deeper?; FAQ
+
+## What Is DDP Shipping? Delivered Duty Paid Explained
+https://www.faelmio.com/glossary/ddp-shipping/
+DDP shipping explained for toy importers: what Delivered Duty Paid includes, how it differs from FOB and CIF, and what to check before accepting a quote.
+Sections: What does a DDP price actually include?; DDP versus FOB and CIF: where the cost sits; When is DDP the right choice for a toy order?; FAQ
+
+## What Is MOQ? Minimum Order Quantity in Toy Sourcing
+https://www.faelmio.com/glossary/moq/
+MOQ explained for toy importers: what a minimum order quantity covers, typical levels for stock and custom toys, and the levers that bring it down.
+Sections: Why do toy factories set a minimum order quantity?; How do MOQ, tooling and unit price interact?; How can a small buyer reduce MOQ?; FAQ
+
+## What Is a CPC? Children's Product Certificate Explained
+https://www.faelmio.com/glossary/cpc-certificate/
+CPC certificate explained for toy importers: the seven required elements, who signs it, how it differs from a test report, and how long records are kept.
+Sections: What must a CPC contain?; How does a toy get a CPC?; Who signs the CPC, and what it does not cover?; FAQ
+
+## What Is FOB? Free On Board Explained for Toy Buyers
+https://www.faelmio.com/glossary/fob-incoterms/
+FOB explained for toy importers: what Free On Board covers, where risk transfers, why Chinese factories quote FOB Ningbo, and when FOB beats DDP.
+Sections: What does FOB include and exclude?; What should you check on an FOB quotation?; When should a buyer choose FOB over DDP?; FAQ
+
+## FOB vs DDP: Which Incoterm Fits Toy Sourcing?
+https://www.faelmio.com/compare/fob-vs-ddp/
+FOB puts freight, duty and customs clearance on the buyer; DDP puts them on the seller. Compare cost, risk transfer and order fit for toy imports.
+Sections: Side-by-side comparison; Cost; Risk; Documents; Lead time; When each term fits; FAQ
+
+## Toy Import Requirements: US, UK, Germany, France, Japan and Korea
+https://www.faelmio.com/compare/toy-import-markets-comparison/
+Toy import requirements in six markets compared: certificates, responsible persons, EPR registration, VAT, duty and the order size each suits.
+Sections: Comparison across six markets; Certificate and registration by market; What changes by market; What does not change; FAQ
+
+## Comparison Guides: Incoterms, Toy Safety Standards and Import Markets
+https://www.faelmio.com/compare/
+Side-by-side comparisons for toy buyers: FOB and DDP Incoterms, EN71 and ASTM F963 testing, and import requirements across six major markets.
+Sections: The three comparisons; How to use them together; FAQ
+
+## EN71 vs ASTM F963: Which Toy Safety Standard Applies?
+https://www.faelmio.com/compare/en71-vs-astm-f963/
+EN71 governs EU toy safety, ASTM F963 governs the US. Compare test scope, documents, cost, retesting rules and whether one report can cover both markets.
+Sections: What each standard covers; Where the two standards overlap; Where the certificates differ; Cost and lead time; FAQ
+
+## OEM Plush Toy Manufacturer in China
+https://www.faelmio.com/custom-toy-oem/plush-toys/
+Custom plush toy manufacturing in China: design, fabric sourcing, sampling, embroidery, stuffing, EN71 and ASTM testing, DDP delivery.
+Sections: What we produce; Fabric, filling and construction; Safety and testing; MOQ, sampling and lead time; How the project runs; FAQ
+
+## OEM Water Toy Manufacturer in China
+https://www.faelmio.com/custom-toy-oem/water-toys/
+OEM water toy manufacturing in China: inflatable pool toys, swim rings and water play sets. MOQ, tooling, EN71 and CPC testing, DDP delivery.
+Sections: What we manufacture; Materials and construction; Compliance and testing; MOQ, tooling and lead time; How the project runs; FAQ
+
+## Toy Sourcing and Import to the United States
+https://www.faelmio.com/markets/united-states/
+Importing toys into the US: CPC and ASTM F963 testing, CPSIA, Section 301 tariffs, sea transit to LA and New York, and Amazon FBA labelling requirements.
+Sections: Market snapshot; The compliance route; Shipping, duty and VAT; Marketplace and retail requirements; How Faelmio supports US buyers; FAQ
+
+## Toy Sourcing and Import to Germany
+https://www.faelmio.com/markets/germany/
+Importing toys into Germany: CE and EN71, GPSR and the EU responsible person, LUCID packaging registration, 19% VAT, and Amazon.de requirements.
+Sections: Market snapshot; The compliance route; Packaging, electrical and battery rules; Shipping, duty and VAT; Marketplace and retail requirements; How Faelmio supports German buyers; FAQ
+
+## Toy Sourcing and Import to the United Kingdom
+https://www.faelmio.com/markets/united-kingdom/
+Importing toys into the UK: CE or UKCA marking, the UK responsible person, 20% VAT, transit to Felixstowe and Southampton, and Amazon UK labelling.
+Sections: Market snapshot; The compliance route; Shipping, duty and VAT; Marketplace and retail requirements; How Faelmio supports UK buyers; FAQ
+
+## Toy Import Markets: Compliance, Duty and Shipping by Country
+https://www.faelmio.com/markets/
+Country guides for toy importers: certification, duty and VAT, shipping transit, marketplace rules and labelling for the US, UK, Germany, France, Japan and Korea.
+Sections: Choose your market; What these guides cover; What does not change
+
+## Toy Sourcing and Import to France
+https://www.faelmio.com/markets/france/
+Importing toys into France: CE and EN71, GPSR, Triman sorting logo, AGEC EPR registration, French language rules, 20% VAT and Amazon.fr requirements.
+Sections: Market snapshot; The compliance route; Packaging and producer responsibility; Shipping, duty and VAT; Marketplace and retail requirements; How Faelmio supports French buyers; FAQ
+
+## Toy Sourcing and Import to South Korea
+https://www.faelmio.com/markets/south-korea/
+Importing toys into Korea: KC certification under the Children's Products Safety Act, 10% VAT, Korea-China FTA duty, short-sea transit and Coupang requirements.
+Sections: Market snapshot; The compliance route; Testing and timing; Shipping, duty and VAT; Marketplace and retail requirements; How Faelmio supports Korean buyers; FAQ
+
+## Toy Sourcing and Import to Japan
+https://www.faelmio.com/markets/japan/
+Importing toys into Japan: ST Mark testing, PSE for electric toys, 10% consumption tax, short-sea transit, JAN codes and Japanese labelling requirements.
+Sections: Market snapshot; The compliance route; ST testing in practice; Shipping, duty and tax; Marketplace and retail requirements; How Faelmio supports Japanese buyers; FAQ
+
+## Chinese New Year 2027: Toy Production and Shipping Cutoffs
+https://www.faelmio.com/blog/chinese-new-year-2027-toy-production-cutoffs/
+Chinese New Year falls on 6 February 2027. What the factory shutdown actually looks like, the cargo cutoffs for sea, LCL, rail and air, and a reverse-planned schedule that avoids a March stockout.
+Sections: What actually happens around Chinese New Year; The 2027 calendar; Cargo cutoffs by shipping mode; A reverse-planned example; The three mistakes buyers make; What changes after the holiday; A practical checklist; Where this fits the rest of your sourcing plan
+
+## Toy Safety Testing: Real Costs and Timelines for 2027
+https://www.faelmio.com/blog/toy-safety-testing-cost-timeline/
+What a toy test actually costs per SKU, how long EN71, ASTM F963, CPSIA and EN 62115 take, how labs quote, and the failures that force a retest.
+Sections: Test report, certificate and declaration are not the same; The test matrix by market; What samples the lab needs; What testing costs in 2026; How long testing really takes; How to reduce testing cost without cutting corners; The failures that cost the most; Report validity and retest triggers; How to brief a lab; Where this fits the compliance file
+
+## Toy Mold and Tooling Costs in China: What You Actually Pay
+https://www.faelmio.com/blog/toy-mold-tooling-cost-china/
+Indicative 2026 tooling prices for injection, blow and rotocast toy molds, what drives the quote, who owns the tool, and how to amortise it without losing the asset.
+Sections: The main tooling types; What actually drives an injection mould quote; Three worked comparisons; Who owns the mould; Amortisation models; T1, T2 and approval; Using an existing mould; Red flags in a tooling quote; A practical checklist
+
+## RC and Electronic Toys: Battery, Radio and Charging Compliance
+https://www.faelmio.com/blog/rc-electronic-toys-compliance/
+A battery turns a simple toy into a product with freight, radio and charger obligations. How to choose the battery, what EN 62115, FCC, PSE and KC actually test, and why button cells need a tool-locked compartment.
+Sections: Decision one: is the battery included?; Battery chemistry: what to specify; What the standards actually cover; Radio: the part buyers forget; Button cells and Reese's Law; Charging: keep the adapter out of the box; UN38.3 and shipping lithium batteries; The inspection checks that matter for electronics; Cost and timeline, roughly; The short version
+
+## Toy Landed Cost: The 9 Costs Buyers Forget
+https://www.faelmio.com/blog/toy-landed-cost-calculation/
+FOB price is not your cost. A worked example of nine landed-cost items for a toy container — freight, duty, VAT, port fees, inspection and FBA — and how to calculate them.
+Sections: The nine cost items; A worked example: 1,000 plush toys; Duty rates by market (HS 9503); VAT is not the same as duty; The three errors that cost the most; A simple template you can reuse; Where this changes your sourcing decision; A practical next step
+
+## Plush Toy Sourcing Guide: Fabric, Filling and Fire Safety
+https://www.faelmio.com/blog/plush-toy-sourcing-guide/
+A plush toy is only as good as its fabric weight, filling and stitching. How to write a spec sheet Chinese factories can quote from, the five QC checks that catch bad batches, and where EN71-2 fire testing actually bites.
+Sections: Fabric: the four numbers that define it; Filling: what is actually inside; Construction: where safety lives; Fire safety: EN 71-2 and ASTM F963; Chemical and labelling obligations; The five inspection checks that catch bad plush; How to write the spec so quotes are comparable; The short version
+
+## EU GPSR for Toy Sellers: The 2024 Rules in Practice
+https://www.faelmio.com/blog/eu-gpsr-toy-sellers/
+GPSR has applied since 13 December 2024. What it actually requires from toy sellers — an EU responsible person, listing disclosures, technical files — and where CE plus EN71 is no longer enough.
+Sections: What GPSR is, and what it is not; The six obligations that matter to a seller; What your listing must show; Who can be the responsible person; The five misunderstandings we see most; A practical compliance checklist; Where this fits in the buying process; The short version
+
+## STEM Toy Sourcing: Age Grading, Magnets and Test Scope
+https://www.faelmio.com/blog/stem-toy-sourcing-guide/
+STEM is a marketing label, not a safety category. How building sets, science kits and coding robots differ in risk, where the age grade becomes a hard constraint, the magnet and chemistry rules, and how to make educational claims you can defend.
+Sections: The four archetypes; Age grading is a design constraint, not a marketing choice; Magnets: the highest-severity hazard in STEM; Chemistry kits: extra standards, extra labelling; Electronics inside a STEM kit; Educational claims you can defend; Where kits actually fail at QC; Test scope and documents by archetype; Checklist before you place the order; The short version
+
+## Amazon Toy Compliance Checklist Before You Launch an ASIN
+https://www.faelmio.com/blog/amazon-toy-compliance-checklist/
+A stage-by-stage checklist for launching a toy on Amazon: CPC and tracking label in the US, CE plus GPSR fields in the EU, warning wording, restricted categories, battery documents, and the file set that clears a compliance review.
+Sections: Stage 1 — before you order; Stage 2 — testing and documents; Stage 3 — the warning text; Stage 4 — listing build; Stage 5 — when Amazon asks for documents; Restricted and high-scrutiny items; The one-page pre-launch checklist; The short version
+
+## FBA First Leg: Consolidation, Inbound Rules and the Fees Buyers Miss
+https://www.faelmio.com/blog/fba-first-leg-consolidation/
+Getting cartons from a Yiwu factory into an Amazon fulfilment centre without surcharges: how consolidation works, the inbound rules that cause rejections, and the fee stack that never appears in a freight quote.
+Sections: The route, and who touches it; Three inbound models; Consolidation: the part that pays for itself; Carton math before the quote; Amazon inbound rules that get shipments rejected; The fee stack that no freight quote includes; Duty, and why the number keeps moving; Documents for the first leg; Timeline, realistically; The short version
+
+## AQL in Practice: Sampling, Defect Classes and Reading the Report
+https://www.faelmio.com/blog/aql-toy-inspection-in-practice/
+AQL 2.5 does not mean 2.5% defects allowed. How the sampling tables actually work for toy orders, what critical/major/minor should cover, and how to act on a report instead of just filing it.
+Sections: What AQL actually means; The sampling table, in the sizes that matter; Critical, major, minor — the three-class system; Writing the inspection spec into the PO; When to inspect; Reading the report like a buyer; What AQL cannot do; The short version
+
+## Payment Terms with Chinese Toy Factories: T/T, L/C, and When to Walk Away
+https://www.faelmio.com/blog/toy-factory-payment-terms/
+30/70 T/T is standard, but the details decide who carries the risk. How payment terms work with Chinese toy factories, the red flags of bank-fraud scams, and when to refuse.
+Sections: The five structures you will be offered; What the deposit actually covers; The clause that matters more than the percentage; Bank fraud: the risk nobody warns you about; Red flags that mean stop; When to walk away; A workable default
+
+## Small Batch Toy Sourcing: 100–500 pcs Without Getting Ignored
+https://www.faelmio.com/blog/small-batch-toy-sourcing/
+Factories quote 1,000 pcs minimum because small orders are unprofitable for them, not because they dislike you. Five ways to get 100–500 pcs at a workable price, plus the real premium to expect.
+Sections: Why small orders get ignored; What is realistic at each volume; Five ways to get to 100–500 pcs; The inquiry that actually gets a reply; Three traps in small-batch sourcing; After the test order; When small batch is the wrong answer
+
+## Japan ST Mark and Korea KC: Selling Toys into Japan and Korea
+https://www.faelmio.com/blog/japan-st-korea-kc-toy-certification/
+Japan and Korea both test toys for the same hazards as the EU and US — but neither accepts an EN71 or CPC report. What the ST Mark and KC confirmation actually require, who can apply, and how to plan the labels.
+Sections: Japan: the ST Mark; Korea: KC confirmation for children's products; Japan vs Korea vs EU vs US at a glance; Planning the sequence; The mistakes that cost the most; The short version
+
+## Why Custom Plush Toy Quotes Differ by 3x
+https://www.faelmio.com/blog/custom-plush-toy-pricing-differences/
+Three factories quote USD 2.40, USD 4.10 and USD 6.80 for the same plush design. Here is what is actually different in each quote, and how to compare them line by line.
+Sections: What is actually inside a plush quote; The five differences that cause most of the gap; How to compare quotes properly; The three most common quote traps; When the cheap quote is genuinely fine; A practical next step
+
+## TPR vs PU vs Silicone: Which Squishy Toy Material to Choose
+https://www.faelmio.com/blog/tpr-vs-pu-vs-silicone-squishy/
+TPR, PU foam and silicone squishy toys look similar but differ in cost, rebound, smell, tearing and compliance. A side-by-side comparison for buyers specifying material.
+Sections: Quick comparison; TPR (thermoplastic rubber); PU foam (polyurethane); Silicone; The compliance angle; How to specify material in a PO; A decision shortcut
+
+## Pet Toy Export to the US: What Actually Applies
+https://www.faelmio.com/blog/pet-toy-us-export-requirements/
+Pet toys are not covered by CPSIA, which surprises most buyers. Here is what does apply — FDA feed rules for edible chews, state chemical laws, Amazon documentation, and labeling.
+Sections: The key distinction: pet toys are not children's products; What does apply; Labeling that is actually required; Chew strength is the real quality spec; What to ask your supplier for; Summary
+
+## Toy Packaging Cost Comparison: Polybag vs Colour Box vs Blister
+https://www.faelmio.com/blog/toy-packaging-cost-comparison/
+Packaging is 5–15% of a toy's landed cost and determines whether a product can sit on a retail shelf. Real cost ranges for polybag, colour box, blister and display carton.
+Sections: Cost ranges by format; The hidden costs nobody quotes; Polybag: when it is the right answer; Colour box: the default for retail; Blister and display carton; A practical packaging sequence; What to put in the PO
+
+## Yiwu Sourcing Agent vs Alibaba vs Buying Direct: Which Wins in 2026?
+https://www.faelmio.com/blog/yiwu-agent-vs-alibaba-vs-direct-factory/
+A line-by-line comparison of sourcing toys via a Yiwu agent, Alibaba, or direct from a Chinese factory: real cost, hidden risks, and fit by order size.
+Sections: The short answer; What each route actually costs; Where Alibaba wins; Where a sourcing agent wins; Where buying direct wins; The risks nobody puts in the comparison table; How to decide in ten minutes; Frequently asked questions
+
+## How to Verify a Chinese Toy Factory Before You Pay a Deposit
+https://www.faelmio.com/blog/verify-chinese-toy-factory/
+Nine checks that separate a real toy manufacturer from a trading company, what each document proves, and the two questions that get a straight answer on a factory video call.
+Sections: The documents; The physical evidence; The commercial signals; The two questions that reveal the most; What an audit does not tell you; Practical sequencing
+
+## EN71, ASTM F963 and GPSR: Which Toy Certificate You Need Where
+https://www.faelmio.com/blog/en71-astm-gpsr-toy-compliance/
+A country-by-country map of what a toy actually needs: EN71 for the EU, ASTM F963 and CPC for the US, plus the EU responsible person rule under GPSR that catches most importers.
+Sections: The map; EN71: three parts, not one; CE marking is a declaration, not a certificate; The GPSR rule most importers miss; US: the ASTM and CPC combination; Japan, Korea, UK in one line each; What to actually request from a factory; How this affects sourcing decisions
+
+## CPC Certificate for Amazon Toy Sellers: What Actually Gets Rejected
+https://www.faelmio.com/blog/cpc-certificate-amazon-toys/
+What a Children's Product Certificate must contain to clear Amazon and US customs, why most toy CPCs get rejected, and how to get one from a Chinese factory.
+Sections: What a CPC actually is; Which rules a toy is tested against; The five rejection reasons we see most; What it costs and how long it takes; The trap: certificates that exist but do not cover your order; What to ask your factory for; Where this fits in a sourcing relationship
+
+## How to Lower MOQ with Chinese Toy Factories (Without Paying More)
+https://www.faelmio.com/blog/lower-moq-toy-factory/
+Why Chinese toy factories set minimum order quantities, which levers actually move them, and the four tactics that get a 1,000-piece MOQ down to 300 without a price penalty.
+Sections: Why the number is what it is; Four levers that work; What does not work; When to accept the higher MOQ; A workable script for the first message; After the trial order
+
+## Inflatable Pool Float — Heavy-Duty Vinyl Float
+https://www.faelmio.com/toys/outdoor-water-toys/FM-OW-V8005A/
+Inflatable pool float in 0.3mm+ UV-resistant vinyl with safety valves, reinforced seams tested to 100kg and dozens of shapes. Wholesale from 200 pcs.
+Sections: Features; Why buyers choose this inflatable pool float; Packing and carton details; Ordering and OEM options
+
+## Remote Control Car — 2.4GHz RC Toy Car
+https://www.faelmio.com/toys/rc-electronic-toys/FM-RC-V8007A/
+Remote control car with 2.4GHz interference-free control, rechargeable Li-ion battery with 20+ min runtime and durable ABS shell with TPR tires. From 100 pcs.
+Sections: Features; Why buyers choose this remote control car; Packing and carton details; Ordering and OEM options
+
+## Posable Action Figure — 30+ Articulation Points
+https://www.faelmio.com/toys/dolls-action-figures/FM-DA-V8003A/
+Posable action figure with 30+ articulation points, interchangeable accessories and PVC/POM plastic, colour-matched to your artwork. OEM orders from 200 pcs.
+Sections: Features; Why buyers choose this posable action figure; Packing and carton details; Ordering and OEM options
+
+## Push Pop Bubble — Silicone Sensory Fidget Toy
+https://www.faelmio.com/toys/fidget-sensory-toys/FM-FS-V8001A/
+Push pop bubble silicone fidget toy for stress relief and ADHD focus, with 20+ shapes in food-grade BPA-free silicone, CE, EN71 and ASTM compliant.
+Sections: Features; Why buyers choose this push pop bubble; Packing and carton details; Ordering and OEM options
+
+## Building Blocks Set — ABS STEM Preschool Bricks
+https://www.faelmio.com/toys/educational-stem-toys/FM-ES-V8004A/
+Building blocks set in safe ABS plastic with smooth edges, compatible with major brick brands, for preschool STEM and motor skills. Wholesale from 300 sets.
+Sections: Features; Why buyers choose this building blocks set; Packing and carton details; Ordering and OEM options
+
+## Novelty Party Pack — Assorted Party Favor Toys
+https://www.faelmio.com/toys/party-promotional-toys/FM-PP-V8006A/
+Novelty party pack with 8–15 assorted items — balloons, bubbles, whistles and glow items — for birthdays, corporate events and promotions. From 1,000 packs.
+Sections: Features; Why buyers choose this novelty party pack; Packing and carton details; Ordering and OEM options
+
+## Stock Plush Toys — Ready-to-Ship Wholesale Plush
+https://www.faelmio.com/toys/plush-toys/FM-PL-V8002A/
+Stock plush toys with 300+ proven designs ready to ship from Yiwu, low MOQ from 100 pcs and pre-tested CE, EN71 and ASTM compliance for fast restocking.
+Sections: Features; Why buyers choose stock plush toys; Packing and carton details; Ordering stock designs
+
+## OEM Toy Manufacturing in China: A B2B Buyer's Playbook
+https://www.faelmio.com/blog/oem-toy-manufacturing-china/
+Step-by-step guide to OEM toy development in China — from initial concept through tooling, production, QC and shipping. Real timelines, costs and pitfalls.
+Sections: What OEM Means; Finding the Right Factory; Sampling & Tooling; Quality Control; Shipping & Logistics; Real-World Timeline
+
+## Toy Safety Certifications Explained: CE, EN71, ASTM F963, GPSR
+https://www.faelmio.com/blog/toy-safety-certifications/
+Everything B2B toy buyers need to know about global toy safety certifications. Which ones you need, how to get them, and avoiding costly compliance mistakes.
+Sections: Why Compliance Matters; CE & EN71 for Europe; ASTM F963 for the USA; GPSR & UKCA for UK; Third-Party Testing; Quick Checklist
+
+## Yiwu Toy Sourcing Guide 2026: How to Find Reliable Manufacturers in China
+https://www.faelmio.com/blog/yiwu-toy-sourcing-guide/
+A comprehensive guide to sourcing toys from Yiwu in 2026. Learn where to find reliable factories, how to negotiate MOQs, and avoid common pitfalls.
+Sections: Why Yiwu; Key Toy Categories; How to Find Suppliers; Avoiding Common Pitfalls; Working with a Sourcing Agent
+
+## Toy Quality Control & Compliance: CE, EN71, ASTM, CPC
+https://www.faelmio.com/quality-compliance/
+How Faelmio handles toy compliance for the US, EU, UK and Japan — CE, EN71, ASTM F963, CPSIA, CPC, GPSR, REACH — plus a three-stage AQL inspection process.
+Sections: What every buyer needs before the first order; Which tests apply to your product; Our three-stage inspection process {#inspection}; What counts as a defect; Factory vetting before we place an order; Packaging and labeling compliance; Request a compliance pack; Common questions; Related guides
+
+## Thank You
+https://www.faelmio.com/thanks/
+We received your inquiry. We will reply within 24 hours.
+
+## Contact Faelmio: Toy Sourcing Quote in 24 Hours
+https://www.faelmio.com/contact/
+Send your toy sourcing inquiry, OEM quotation request or product idea to our Yiwu team. You get costs, MOQ and lead times within 24 hours.
+Sections: Contact Info
+
+## About Faelmio — 13 Years Sourcing Toys from Yiwu
+https://www.faelmio.com/about/
+Faelmio is a toy sourcing team in Yiwu, China, operated by Yiwu Maxon Imp.&Exp.Co.,Ltd. (义乌市贸翔进出口有限公司) Since 2012 — 13 years of supply-chain experience for B2B buyers and toy brands.
+Sections: Who we serve
+
+## Faelmio | Toy Sourcing Agent
+https://www.faelmio.com/
+Professional Yiwu toy sourcing agent for B2B buyers. OEM custom toys, AQL QC, consolidation and DDP shipping worldwide.
+
+## Privacy Policy
+https://www.faelmio.com/privacy/
+How Faelmio collects, uses and protects your data under GDPR and CCPA, plus your access, correction and deletion rights.
+Sections: What we collect; How we use it; Cookies and analytics; Who we share data with; How long we keep it; Your rights; Children; Security; Changes; Contact
+
+## How to Order: Toy Sourcing Process, Payment & Terms
+https://www.faelmio.com/how-to-order/
+The Faelmio ordering process step by step: quote, samples, tooling, deposit, production, inspection and shipping, with typical timings.
+Sections: The process, start to finish; 1. Enquiry — what to send; 2. Quotation; 3. Sampling; 4. Mould and tooling ownership {#tooling}; 5. Payment terms {#payment}; 6. Production and updates; 7. Inspection before balance payment; 8. Shipping and documents; Cancellation and claims
+
+## Toy Shipping from China: EXW, FOB, DDP & FBA Prep
+https://www.faelmio.com/shipping-logistics/
+Shipping toys from Yiwu and Ningbo — EXW vs FOB vs DDP compared, sea freight transit times by destination, air and rail options, consolidation and Amazon FBA prep.
+Sections: Why shipping decides your margin; EXW vs FOB vs DDP {#incoterms}; Transit times by destination; LCL vs FCL; Consolidation across suppliers; Amazon FBA preparation; Packaging for ocean transit; Documents you receive; Track your shipment; Get a landed-cost quote
+
+## Terms of Service
+https://www.faelmio.com/terms/
+Terms of service for Faelmio toy sourcing: quotation validity, payment, tooling ownership, inspection, compliance responsibility and liability.
+Sections: 1. Website content; 2. Quotations; 3. Orders and payment; 4. Samples and tooling; 5. Intellectual property; 6. Quality and inspection; 7. Compliance and testing; 8. Shipping and risk; 9. Cancellation; 10. Limitation of liability
+
+## Toy Sourcing Blog: China Factory and Compliance Guides
+https://www.faelmio.com/blog/
+Expert articles on Yiwu toy sourcing, OEM manufacturing, safety certifications and B2B import best practices.
+
+## Supplier Sourcing & Negotiation
+https://www.faelmio.com/custom-toy-oem/sourcing/
+We find and verify the right Yiwu factories, negotiate best prices and MOQ on your behalf.
+Sections: How It Works; What We Provide
+
+## QC Inspection Services
+https://www.faelmio.com/custom-toy-oem/qc-inspection/
+AQL Level II pre-shipment inspection and on-site factory QC by our local inspectors in China.
+Sections: AQL Level II; On-site Factory QC; Reporting
+
+## Sampling & Molding Management
+https://www.faelmio.com/custom-toy-oem/sampling-molding/
+From prototype sketches to production tooling — we manage every step of OEM sampling and mold development.
+Sections: Prototype → Tooling → Pre-production; Revisions
+
+## Custom Toy OEM Manufacturer — From Sketch to Shelf
+https://www.faelmio.com/custom-toy-oem/
+Custom toy OEM manufacturer in Yiwu: 3D design, prototyping, tooling, sampling, mass production, AQL QC and DDP delivery.
+Sections: What's included; Compliance support
+
+## Toy Categories
+https://www.faelmio.com/toys/
+Browse 8 toy categories sourced from audited Yiwu factories: fidget, plush, educational, RC, outdoor, party, dolls and pet toys. MOQ from 500 pcs, OEM and stock.
+
+## Squeaky Plush Dog Toy, Soft Corn Fleece Animal Chew Toy
+https://www.faelmio.com/toys/pet-toys/FM-PST-P6001A/
+Squeaky plush dog toy in soft corn fleece for teeth grinding & dental cleaning. Puppy teething toy, boredom relief, safe for small, medium & large dogs.
+Sections: Why pet owners love this squeaky chew toy; Corn fleece vs regular plush — what makes this toy different; Three animal designs for every dog personality; Dental cleaning & boredom relief — for puppies and adult dogs; Retail-ready packaging and wholesale logistics; Custom OEM options; Compliance and safety
+
+## Smart Bouncing Ball Dog Toy, Motion Activated Automatic Rolling Pet Toy with LED Light
+https://www.faelmio.com/toys/pet-toys/FM-BBT-B5001A/
+Smart bouncing ball dog toy, motion activated with automatic rolling & LED light. Chew-resistant jumping ball for small & medium dogs, cats, USB rechargeable.
+Sections: Why pet parents love this smart bouncing ball; How the smart play cycle works; LED light ring for day and night play; Battery life and charging; Built for real pets — and real owners; Two stock colors, one compact size; Retail-ready packaging and logistics; Custom OEM options; Compliance and safety
+
+## Pet Toys
+https://www.faelmio.com/toys/pet-toys/
+Chew toys, plush squeakers, rubber balls, teaser wands and accessories for dogs, cats and small pets from Yiwu factories.
+
+## Outdoor & Water Toys
+https://www.faelmio.com/toys/outdoor-water-toys/
+Inflatable toys, beach gear, pool floats and outdoor activity toys.
+
+## RC & Electronic Toys
+https://www.faelmio.com/toys/rc-electronic-toys/
+Remote control cars, drones, robots, light-up toys and electronic novelty items.
+
+## Dolls & Action Figures
+https://www.faelmio.com/toys/dolls-action-figures/
+Fashion dolls, articulated action figures, collectibles and licensed character toys.
+
+## Crispy Squishy Tomato Fidget Toy
+https://www.faelmio.com/toys/fidget-sensory-toys/FM-CST-V8002A/
+Crispy squishy tomato fidget toy with a crackling wax shell and slow-rebound PU core. Sensory stress relief for
+Sections: Why buyers love this crispy tomato squishy; What makes the "crispy" texture different; Sensory and stress relief for kids, teens and adults; Retail-ready sets and wholesale packaging; Custom OEM options; Compliance and testing
+
+## Crunchy 3-Color Squishy Ball Fidget Toy
+https://www.faelmio.com/toys/fidget-sensory-toys/FM-CST-Z1001A/
+Crunchy marbled 3-color squishy fidget ball filled with soft clay. ASMR sound when squeezed, slow rebound TPR shell,
+Sections: Why buyers love this crunchy squishy ball; What makes the "crunchy" texture special; Portable stress relief for all ages; Retail-ready packaging and wholesale logistics; Custom OEM options; Compliance and testing
+
+## Crispy Squishy Potato Fidget Toy
+https://www.faelmio.com/toys/fidget-sensory-toys/FM-CST-V8003A/
+Crispy squishy potato fidget toy with a crackling wax shell and slow-rebound PU core. Sensory stress relief for
+Sections: Why buyers love this crispy potato squishy; What makes the "crispy" texture different; Sensory and stress relief for kids, teens and adults; Retail-ready sets and wholesale packaging; Custom OEM options; Compliance and testing
+
+## Fidget & Sensory Toys
+https://www.faelmio.com/toys/fidget-sensory-toys/
+Pop its, fidget spinners, stress relief and sensory toys for all ages.
+
+## Educational & STEM Toys
+https://www.faelmio.com/toys/educational-stem-toys/
+Learning toys, building blocks, science kits and early education toys from Yiwu.
+
+## Party & Promotional Toys
+https://www.faelmio.com/toys/party-promotional-toys/
+Party favors, giveaways, branded promotional items and seasonal novelties.
+
+## Custom Plush Bear — OEM Soft Toy Manufacturing
+https://www.faelmio.com/toys/plush-toys/FM-PL-014/
+Fully custom plush bear manufactured in Yiwu: your fabric, colour, size and embroidered logo. MOQ 500 pcs, CE/EN71/ASTM tested, retail-ready packaging.
+Sections: Product overview; Materials and safety; How an order runs; Why buyers consolidate here
+
+## Plush Toys
+https://www.faelmio.com/toys/plush-toys/
+Soft stuffed animals, custom plush mascots and promotional plush from Yiwu factories.
+
+## Mandela Catalogue N Plushie, Soft Horror Character Stuffed Toy, Collectible Plush Doll
+https://www.faelmio.com/toys/plush-toys/FM-PT-M2001A/
+Mandela Catalogue N plushie, soft horror character stuffed toy for analog horror fans. Embroidered mask, spiky hair, fluffy plush + PP cotton, collectible doll.
+Sections: Why horror fans love this N plush; Character details that sell the doll; Size, weight and materials; Made for display, built for hugging; How it compares to a generic plush doll; Retail-ready packaging and logistics; Custom OEM options; Compliance and safety

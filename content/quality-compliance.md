@@ -170,3 +170,9 @@ Typical turnaround is 5–10 working days for standard toy test packages. Batter
 ### What happens if an inspection fails?
 
 The lot goes back for rework or replacement at the factory's cost, and we re-inspect before shipping. Your deposit is not released to the factory until the pre-shipment inspection passes.
+
+## Related guides
+
+- [What AQL inspection means](/glossary/aql-inspection/)
+- [CPC certificate explained](/glossary/cpc-certificate/)
+- [GPSR obligations for importers](/glossary/gpsr/)

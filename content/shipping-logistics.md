@@ -182,3 +182,9 @@ We photograph and record the container seal at loading, which establishes condit
 ### Can I combine toys with non-toy products?
 
 Usually yes, provided the combined shipment clears the same customs requirements. Tell us the mix and we will confirm before quoting.
+
+## Related guides
+
+- [DDP shipping explained](/glossary/ddp-shipping/)
+- [FOB Incoterm explained](/glossary/fob-incoterms/)
+- [FOB vs DDP comparison](/compare/fob-vs-ddp/)
