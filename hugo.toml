@@ -289,4 +289,9 @@ style = "github"
 # Official profiles for schema.org sameAs (entity verification for Google & AI engines).
 # Add only URLs that are genuinely yours: LinkedIn, YouTube, Alibaba store, Facebook, Instagram.
 [params.social]
-sameAs = []
+sameAs = [
+  "https://www.linkedin.com/in/faelmio",
+  "https://faelmio.alibaba.com",
+  "https://www.youtube.com/@faelmio",
+  "https://www.facebook.com/faelmio",
+]
