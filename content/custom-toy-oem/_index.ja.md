@@ -1,6 +1,7 @@
 ---
 title: "カスタム玩具OEM受託 — スケッチから店頭まで"
-description: "義烏での玩具OEM受託・カスタム玩具製造：3Dデザイン、試作、金型、サンプル、量産、AQL検査、DDP配送まで一貫対応。"
+seo_title: "フィギュア・玩具のOEM受託｜義烏の工場で試作から量産まで"
+description: "義烏でのフィギュア・玩具OEM受託：3Dデザイン、試作、金型、サンプル、量産、AQL検査、DDP配送まで一貫対応。500個からの小ロットもご相談ください。"
 cover:
   image: "/images/oem/oem-process.webp"
 oem:

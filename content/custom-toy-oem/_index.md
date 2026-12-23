@@ -40,3 +40,5 @@ oem:
 ## Compliance support
 
 Every OEM project can ship with the certifications your market requires — CE and EN71 for the EU, ASTM F963 and CPSIA for the USA, GPSR documentation, plus AQL Level II inspection reports on every lot.
+
+Category programs are quoted separately: [OEM water toys](/custom-toy-oem/water-toys/) covers inflatables, pool toys and valves, while [OEM plush toys](/custom-toy-oem/plush-toys/) covers fabrics, filling, embroidery and safety eyes.
