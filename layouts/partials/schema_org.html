@@ -43,6 +43,42 @@
   {{- end }}
   {{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $crumbs) }}
   {{- end }}
+  {{- if and .IsPage (eq .Section "glossary") }}
+  {{- $termSet := dict "@type" "DefinedTermSet" "name" "Toy Sourcing Glossary" "url" (absURL "/glossary/") }}
+  {{- $graph = $graph | append (dict
+    "@type" "DefinedTerm"
+    "@id" (printf "%s#term" .Permalink)
+    "name" .Title
+    "description" .Description
+    "url" .Permalink
+    "inDefinedTermSet" $termSet
+  ) }}
+  {{- end }}
+  {{- if and .IsPage (eq .Section "custom-toy-oem") }}
+  {{- $graph = $graph | append (dict
+    "@type" "Service"
+    "@id" (printf "%s#service" .Permalink)
+    "name" .Title
+    "serviceType" "Toy OEM manufacturing"
+    "description" .Description
+    "provider" (dict "@id" (printf "%s#business" $home))
+    "areaServed" "Worldwide"
+    "url" .Permalink
+  ) }}
+  {{- end }}
+  {{- if and .IsNode (eq .Section "glossary") }}
+  {{- $termItems := slice }}
+  {{- range $i, $p := .Pages }}
+    {{- $termItems = $termItems | append (dict "@type" "ListItem" "position" (add $i 1) "name" $p.Title "url" $p.Permalink) }}
+  {{- end }}
+  {{- $graph = $graph | append (dict
+    "@type" "DefinedTermSet"
+    "@id" (printf "%s#termset" .Permalink)
+    "name" "Toy Sourcing Glossary"
+    "url" .Permalink
+    "hasDefinedTerm" $termItems
+  ) }}
+  {{- end }}
   {{- if and .IsPage (eq .Section "blog") }}
   {{- $graph = $graph | append (dict
     "@type" "BlogPosting"

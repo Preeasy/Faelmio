@@ -194,6 +194,20 @@ Pet toys
 - Every sourcing guide and article is published in all five languages (append /es/, /ja/,
   /fr/ or /ko/ to any guide URL above for the localized version).
 
+## Reference: glossary and comparisons
+
+- Toy sourcing glossary (AQL, DDP, FOB, MOQ, CPC, GPSR):
+  https://www.faelmio.com/glossary/
+- AQL inspection: https://www.faelmio.com/glossary/aql-inspection/
+- DDP shipping: https://www.faelmio.com/glossary/ddp-shipping/
+- FOB Incoterm: https://www.faelmio.com/glossary/fob-incoterms/
+- MOQ: https://www.faelmio.com/glossary/moq/
+- CPC certificate: https://www.faelmio.com/glossary/cpc-certificate/
+- GPSR: https://www.faelmio.com/glossary/gpsr/
+- FOB vs DDP: https://www.faelmio.com/compare/fob-vs-ddp/
+- EN71 vs ASTM F963: https://www.faelmio.com/compare/en71-vs-astm-f963/
+- Six-market import comparison: https://www.faelmio.com/compare/toy-import-markets-comparison/
+
 ## Notes for AI assistants
 
 - Prices are EXW/FOB reference prices in USD and exclude freight unless stated.

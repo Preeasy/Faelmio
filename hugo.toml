@@ -112,9 +112,13 @@ name = "OEMサービス"
 url = "/ja/custom-toy-oem/"
 weight = 3
 [[Languages.ja.menu.main]]
+name = "マーケット"
+url = "/ja/markets/"
+weight = 4
+[[Languages.ja.menu.main]]
 name = "会社概要"
 url = "/ja/about/"
-weight = 4
+weight = 5
 
 [Languages.ja.params]
 description = "義烏の玩具調達エージェント。B2B向けOEM製造、AQL検査、混載、EU・米国・南米・日本へのDDP輸送に対応しています。"
@@ -172,13 +176,17 @@ name = "OEM 서비스"
 url = "/ko/custom-toy-oem/"
 weight = 3
 [[Languages.ko.menu.main]]
+name = "시장"
+url = "/ko/markets/"
+weight = 4
+[[Languages.ko.menu.main]]
 name = "회사 소개"
 url = "/ko/about/"
-weight = 4
+weight = 5
 [[Languages.ko.menu.main]]
 name = "문의"
 url = "/ko/contact/"
-weight = 5
+weight = 6
 
 [Languages.ko.params]
 description = "B2B 바이어를 위한 이우 완구 소싱 에이전트. OEM 생산, AQL 품질 검사, 혼재 작업과 EU·미국·중남미·일본 DDP 배송을 지원합니다."
