@@ -58,7 +58,7 @@
     "inLanguage" site.Language.LanguageCode
   ) }}
   {{- end }}
-  {{- if and .IsPage (in .Section (slice "markets" "custom-toy-oem")) }}
+  {{- if and .IsPage (in (slice "markets" "custom-toy-oem") .Section) }}
   {{- with .Params.faq }}
   {{- $items := slice }}
   {{- range . }}
