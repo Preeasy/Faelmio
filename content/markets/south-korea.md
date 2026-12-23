@@ -22,16 +22,16 @@ hero_cta:
     url: "/blog/japan-st-korea-kc-toy-certification/"
     style: "btn-secondary"
 cta_title: "Launching a toy in Korea?"
-cta_sub: "Send the product and age grade. We will confirm whether the KC safety confirmation or certification route applies, who can apply, and the Korean label fields."
+cta_sub: "Send the product and age grade. We will confirm whether KC safety certification applies or an exception route is available, who can apply, and the Korean label fields."
 faq:
   - q: "Is KC certification mandatory for toys in Korea?"
-    a: "Children's products, including most toys, require KC compliance before sale. Depending on the product and risk level, the route is either safety certification or safety confirmation; both end with the KC mark and a Korean applicant."
+    a: "Children's products, including most toys, require KC compliance before sale. Toys normally fall under safety certification, and some product types may follow an exception route, so confirm the applicable path with the lab before testing. Either route ends with the KC mark and a Korean applicant."
   - q: "Can a Chinese factory apply for KC?"
     a: "The applicant is normally the Korean importer or manufacturer. A Chinese factory can prepare samples and test data, but the KC registration and label responsibility sit with the Korean entity."
   - q: "Does an EN71 or ASTM report work for Korea?"
     a: "No. Korea requires testing against Korean children's product safety standards by an accredited lab. EN71 and ASTM data can support the technical file but do not replace KC testing."
   - q: "How much duty and VAT applies?"
-    a: "VAT is 10%. Toy duty is typically in the 0–8% range, and the Korea-China FTA may reduce or eliminate it if the origin rules are met and the certificate of origin is valid."
+    a: "VAT is 10%. Toy tariff lines are typically 0–8%, and many apply at 0%; the Korea-China FTA may reduce or eliminate duty further if the origin rules are met and the certificate of origin is valid."
   - q: "Which platforms matter in Korea?"
     a: "Coupang is the largest e-commerce channel, followed by Naver Smart Store. Both require Korean-language listings, a KC number and a Korean importer or seller of record."
 ---
@@ -45,7 +45,7 @@ This guide covers the KC route, duty and VAT, and the marketplace requirements f
 | Item | Detail |
 |---|---|
 | Core regulation | Children's Products Safety Act |
-| Mark | KC mark (safety certification or confirmation) |
+| Mark | KC mark (toys normally safety certification) |
 | Applicant | Korean importer or manufacturer |
 | Duty | Typically 0–8%; Korea-China FTA may apply |
 | VAT | 10% |
