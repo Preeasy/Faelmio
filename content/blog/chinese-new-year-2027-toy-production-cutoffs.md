@@ -36,11 +36,19 @@ The important detail is that **your factory is not the only link**. Fabric mills
 | 10–15 January | Practical cargo cutoff for most FCL sailings |
 | 15–20 January | Factories begin releasing staff; quality risk rises |
 | 20–25 January | Final pre-CNY sailings from Ningbo and Shanghai |
-| 1–5 February | Most factories closed |
+| 22 January | Typical factory wind-down; confirm each supplier's last loading date |
+| 31 January | Make-up working day under the State Council notice |
+| 1–4 February | Most factories already closed; final shipments cleared |
+| 5–13 February | Official Spring Festival public holiday (nine days) |
 | 6 February | Chinese New Year |
+| 14 February | Make-up working day under the State Council notice |
 | 20 February | Lantern Festival; return travel peaks |
 | Late February | Partial restart, often 50–70% capacity |
 | Early to mid-March | Full capacity restored |
+
+The public holiday is set by the State Council and published in the preceding November. Factories set their own shutdown and restart dates, which are usually earlier than the statutory block and are not published anywhere — confirm them in writing with each supplier.
+
+One more date belongs on the plan: Chinese New Year 2028 falls on **26 January**, unusually early. Stock that ships late in 2027 runs straight into the next pre-holiday peak, so a delayed 2027 season does not get a clean recovery.
 
 Treat these as planning ranges, not guarantees. Port congestion, typhoon recovery, and carrier blank sailings can move the practical cutoff by a week in either direction.
 
@@ -59,9 +67,24 @@ The deadline that matters is not "when the factory finishes" but "when the cargo
 
 If your cargo is not ready by these dates, the realistic next sailing is in late February or early March, with arrival in late March or April. That is the difference between being on shelf for spring and missing it entirely.
 
+## Order-by dates by product type
+
+The cargo cutoff tells you when goods must reach the port. The order date is earlier, and it depends on the product. These are planning anchors — confirm the actual slot with your supplier.
+
+| Product type | Order by | Finished and inspected by | What drives it |
+|---|---|---|---|
+| Plush toys | Late October–early November 2026 | Early-to-mid January 2027 | Fabric dyeing lots, embroidery, hand finishing |
+| Injection-moulded toys, existing tooling | Early November 2026 | Mid-January 2027 | Machine slot availability, not moulding speed |
+| Injection-moulded toys, new tooling | Mid-November 2026 at the latest | Mid-January 2027, at risk | Mould making, T1 sample, approval loop |
+| Electronic and battery toys | Late October 2026 | Early January 2027 | PCB and component lead times, battery documents |
+| Wooden toys | Early November 2026 | Mid-January 2027 | Timber drying, painting and assembly cycles |
+| Custom packaging or printed cartons | With the toy PO, never after | Two weeks before the goods finish | Print run, die-cut and glue line close earlier than toy factories |
+
+If a product spans several rows — a plush toy in a custom printed box, for example — the earliest date governs. Packaging is the item buyers forget: the carton factory stops before the toy factory does.
+
 ## A reverse-planned example
 
-Suppose you need 5,000 plush toys in an Amazon US warehouse by **15 March 2027**.
+Planned in late November, here is what a 5,000-piece plush order for **15 March 2027** looked like:
 
 | Step | Date | Assumption |
 |---|---|---|
@@ -75,7 +98,9 @@ Suppose you need 5,000 plush toys in an Amazon US warehouse by **15 March 2027**
 | Materials and components in house | 10 December | 15–20 days after deposit |
 | Deposit and PO confirmed | 25 November | Before peak booking |
 
-This is why the December order is not early — it is already at the edge. Add one week for a new mould, one week for a packaging proof, or two weeks for a component shortage, and the schedule breaks.
+This is why the November deposit is not early — it is already at the edge. Add one week for a new mould, one week for a packaging proof, or two weeks for a component shortage, and the schedule breaks.
+
+Read from late December, the March window for a new plush order has effectively closed: the deposit date has passed and the production slot is gone. The next realistic sea window is April–May 2027; air freight only makes sense for a small top-up of an existing SKU.
 
 ## The three mistakes buyers make
 

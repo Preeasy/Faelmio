@@ -36,11 +36,19 @@ Le détail qui compte, c'est que **votre usine n'est pas le seul maillon**. Les 
 | 10–15 janvier | Date limite pratique pour la plupart des départs FCL |
 | 15–20 janvier | Les usines commencent à libérer du personnel ; le risque qualité augmente |
 | 20–25 janvier | Derniers départs avant le Nouvel An chinois depuis Ningbo et Shanghai |
-| 1–5 février | La plupart des usines fermées |
+| 22 janvier | Arrêt progressif des usines ; confirmer par écrit la dernière date de chargement de chaque fournisseur |
+| 31 janvier | Journée de rattrapage travaillée (avis du Conseil des affaires d'État) |
+| 1–4 février | La plupart des usines sont déjà fermées ; derniers envois dédouanés |
+| 5–13 février | Jours fériés officiels du Nouvel An chinois (neuf jours) |
 | 6 février | Nouvel An chinois |
+| 14 février | Journée de rattrapage travaillée |
 | 20 février | Fête des lanternes ; pic des retours |
 | Fin février | Redémarrage partiel, souvent à 50–70% de capacité |
 | Début à mi-mars | Capacité pleine rétablie |
+
+Le calendrier officiel des jours fériés est fixé par le Conseil des affaires d'État et publié en novembre de l'année précédente. Chaque usine fixe ensuite ses propres dates d'arrêt et de redémarrage, souvent plus tôt que le bloc officiel et jamais publiées : faites-les confirmer par écrit auprès de chaque fournisseur.
+
+Une autre date mérite de figurer au planning : le Nouvel An chinois 2028 tombe le **26 janvier**, particulièrement tôt. Les marchandises expédiées tardivement en 2027 entrent donc directement dans le pic de préparation suivant, sans véritable période de récupération après une saison 2027 décalée.
 
 Considérez ces repères comme des fourchettes de planification, pas des garanties. La congestion portuaire, la reprise après un typhon et les annulations d'escale des armateurs peuvent décaler la date limite pratique d'une semaine dans un sens ou dans l'autre.
 
@@ -59,9 +67,24 @@ L'échéance qui compte n'est pas « quand l'usine termine », mais « quand le 
 
 Si votre cargo n'est pas prêt à ces dates, le prochain départ réaliste se situe fin février ou début mars, pour une arrivée fin mars ou en avril. C'est la différence entre être en rayon au printemps et rater complètement la saison.
 
+## Dates de commande par type de produit
+
+La date limite de cargo indique quand la marchandise doit être au port. La date de commande, elle, est antérieure et dépend du produit. Ce sont des repères de planification : confirmez le créneau réel avec votre fournisseur.
+
+| Type de produit | Commander avant | Produits finis et inspectés avant | Ce qui le détermine |
+|---|---|---|---|
+| Peluches | Fin octobre–début novembre 2026 | Début à mi-janvier 2027 | Bains de teinture du tissu, broderie, finitions à la main |
+| Jouets injectés, moule existant | Début novembre 2026 | Mi-janvier 2027 | Disponibilité des créneaux machines, pas la vitesse de moulage |
+| Jouets injectés, nouveau moule | Mi-novembre 2026 au plus tard | Mi-janvier 2027, risqué | Fabrication du moule, échantillon T1, boucle de validation |
+| Jouets électroniques et piles | Fin octobre 2026 | Début janvier 2027 | Délais des circuits imprimés et des composants, documents piles |
+| Jouets en bois | Début novembre 2026 | Mi-janvier 2027 | Séchage du bois, cycles de peinture et d'assemblage |
+| Emballage personnalisé ou cartons imprimés | Avec le bon de commande, jamais après | Deux semaines avant la fin des produits | Tirage, découpe et lignes de collage s'arrêtent avant les usines de jouets |
+
+Si un produit cumule plusieurs lignes — une peluche dans une boîte imprimée sur mesure, par exemple —, c'est la date la plus précoce qui s'impose. L'emballage est l'élément que les acheteurs oublient : l'usine de cartons s'arrête avant celle des jouets.
+
 ## Un exemple en rétroplanning
 
-Supposons que vous ayez besoin de 5,000 peluches dans un entrepôt Amazon aux États-Unis pour le **15 mars 2027**.
+Planifié fin novembre, voici à quoi ressemblait une commande de 5,000 peluches pour le **15 mars 2027**.
 
 | Étape | Date | Hypothèse |
 |---|---|---|
@@ -75,7 +98,9 @@ Supposons que vous ayez besoin de 5,000 peluches dans un entrepôt Amazon aux É
 | Matières et composants reçus | 10 décembre | 15–20 jours après l'acompte |
 | Acompte et commande confirmés | 25 novembre | Avant le pic de réservation |
 
-Voilà pourquoi la commande de décembre n'est pas en avance : elle est déjà à la limite. Ajoutez une semaine pour un moule neuf, une semaine pour un bon à tirer d'emballage, ou deux semaines pour une pénurie de composants, et le calendrier se brise.
+Voilà pourquoi l'acompte de novembre n'est pas précoce : il est déjà à la limite. Ajoutez une semaine pour un moule neuf, une semaine pour un bon à tirer d'emballage, ou deux semaines pour une pénurie de composants, et le calendrier se brise.
+
+Vu de fin décembre, la fenêtre de mars pour une nouvelle commande de peluches est en réalité fermée : la date d'acompte est passée et le créneau de production est pris. La prochaine fenêtre maritime réaliste se situe en avril–mai 2027 ; le fret aérien ne se justifie que pour un réassort limité d'un SKU existant.
 
 ## Les trois erreurs des acheteurs
 

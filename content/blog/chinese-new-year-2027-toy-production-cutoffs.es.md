@@ -36,11 +36,19 @@ El detalle importante es que **su fábrica no es el único eslabón**. Los telar
 | 10–15 de enero | Corte práctico de carga para la mayoría de las salidas FCL |
 | 15–20 de enero | Las fábricas empiezan a liberar personal; aumenta el riesgo de calidad |
 | 20–25 de enero | Últimas salidas antes del Año Nuevo Chino desde Ningbo y Shanghái |
-| 1–5 de febrero | La mayoría de las fábricas, cerradas |
+| 22 de enero | Cese habitual de actividad en las fábricas; confirme por escrito la última fecha de carga de cada proveedor |
+| 31 de enero | Día laborable de recuperación según el aviso del Consejo de Estado |
+| 1–4 de febrero | La mayoría de las fábricas ya están cerradas; salida de los últimos envíos |
+| 5–13 de febrero | Festivo oficial del Año Nuevo Chino (nueve días) |
 | 6 de febrero | Año Nuevo Chino |
+| 14 de febrero | Día laborable de recuperación según el aviso del Consejo de Estado |
 | 20 de febrero | Festival de los Faroles; pico de viajes de regreso |
 | Finales de febrero | Reinicio parcial, a menudo al 50–70% de capacidad |
 | Principios o mediados de marzo | Capacidad plena restablecida |
+
+El festivo oficial lo fija el Consejo de Estado y se publica en noviembre del año anterior. Cada fábrica decide sus propias fechas de cierre y de reinicio, que normalmente son anteriores al bloque legal y no se publican en ningún sitio: confírmelas por escrito con cada proveedor.
+
+Hay una fecha más que debería estar en el plan: el Año Nuevo Chino de 2028 cae el **26 de enero**, excepcionalmente pronto. La mercancía que salga tarde en 2027 choca de lleno con el siguiente pico de aprovisionamiento, de modo que una temporada de 2027 retrasada no tiene una recuperación limpia.
 
 Considérelos rangos de planificación, no garantías. La congestión portuaria, la recuperación tras un tifón y las cancelaciones de escala de las navieras pueden desplazar el corte práctico una semana en cualquier dirección.
 
@@ -59,9 +67,24 @@ La fecha que importa no es «cuándo termina la fábrica», sino «cuándo debe 
 
 Si su carga no está lista en esas fechas, la siguiente salida realista es a finales de febrero o principios de marzo, con llegada a finales de marzo o en abril. Es la diferencia entre estar en la estantería en primavera o perderse la temporada por completo.
 
+## Fechas límite de pedido según el tipo de producto
+
+El corte de carga le dice cuándo debe estar la mercancía en el puerto. La fecha de pedido es anterior y depende del producto. Son referencias de planificación; confirme el hueco real con su proveedor.
+
+| Tipo de producto | Pedir antes de | Terminado e inspeccionado antes de | Qué lo determina |
+|---|---|---|---|
+| Peluches | Finales de octubre–principios de noviembre de 2026 | Principios o mediados de enero de 2027 | Lotes de teñido del tejido, bordado, acabado manual |
+| Juguetes de inyección, molde existente | Principios de noviembre de 2026 | Mediados de enero de 2027 | Disponibilidad de hueco de máquina, no la velocidad de inyección |
+| Juguetes de inyección, molde nuevo | Mediados de noviembre de 2026 como máximo | Mediados de enero de 2027, con riesgo | Fabricación del molde, muestra T1, ciclo de aprobación |
+| Juguetes electrónicos y con pilas | Finales de octubre de 2026 | Principios de enero de 2027 | Plazos de PCB y componentes, documentación de baterías |
+| Juguetes de madera | Principios de noviembre de 2026 | Mediados de enero de 2027 | Secado de la madera, ciclos de pintura y montaje |
+| Embalaje personalizado o cajas impresas | Con el pedido del juguete, nunca después | Dos semanas antes de que termine la mercancía | La tirada de impresión, el troquelado y la línea de encolado cierran antes que las fábricas de juguetes |
+
+Cuando un producto cruza varias filas —un peluche en una caja impresa personalizada, por ejemplo— manda la fecha más temprana. El embalaje es lo que los compradores olvidan: la fábrica de cartón cierra antes que la de juguetes.
+
 ## Un ejemplo planificado al revés
 
-Suponga que necesita 5,000 peluches en un almacén de Amazon en EE. UU. para el **15 de marzo de 2027**.
+Planificado a finales de noviembre, así se veía un pedido de 5,000 peluches para el **15 de marzo de 2027**:
 
 | Paso | Fecha | Supuesto |
 |---|---|---|
@@ -75,7 +98,9 @@ Suponga que necesita 5,000 peluches en un almacén de Amazon en EE. UU. para el 
 | Materiales y componentes en fábrica | 10 de diciembre | 15–20 días después del depósito |
 | Depósito y pedido confirmados | 25 de noviembre | Antes del pico de reservas |
 
-Por eso el pedido de diciembre no es temprano: ya está al límite. Sume una semana por un molde nuevo, una semana por una prueba de embalaje o dos semanas por la falta de un componente, y el calendario se rompe.
+Por eso pagar el depósito en noviembre ya no es pronto: va justo en el límite. Sume una semana por un molde nuevo, una semana por una prueba de embalaje o dos semanas por la falta de un componente, y el calendario se rompe.
+
+Visto desde finales de diciembre, la ventana de marzo para un pedido nuevo de peluches está en la práctica cerrada: la fecha del depósito ha pasado y la capacidad ya está comprometida. La siguiente ventana marítima realista es abril–mayo de 2027; el flete aéreo solo tiene sentido para una reposición pequeña de una referencia que ya tenga.
 
 ## Los tres errores que cometen los compradores
 
