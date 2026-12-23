@@ -79,7 +79,7 @@ Plan 3–5 weeks for testing and application, longer if a sample fails and the m
 
 ## Shipping, duty and tax
 
-Japan is the shortest sea route from China: 3–7 days from Ningbo or Shanghai to Tokyo, Yokohama, Osaka or Kobe, plus clearance and inland delivery. That speed makes Japan attractive for replenishment, but it also means the certification must be completed before the first order, not after.
+Japan is the shortest sea route from China: 3–7 days from Ningbo or Shanghai to Tokyo, Yokohama, Osaka or Kobe, plus clearance and inland delivery. That speed makes Japan attractive for replenishment, but it also means the certification must be completed before the first order, not after. If the first shipment has to land before the spring reset, check the [2027 Chinese New Year cutoffs](/blog/chinese-new-year-2027-toy-production-cutoffs/) first.
 
 Duty on most toy lines is low or zero. Consumption tax is 10% on the import value, and the importer must be registered or use a customs broker who handles the payment. For DDP shipments, confirm who is the importer of record and who holds the ST certificate.
 

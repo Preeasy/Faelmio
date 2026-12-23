@@ -99,6 +99,8 @@ Two country profiles are covered in more detail: [Germany](/markets/germany/) fo
 
 Most EU containers arrive through Rotterdam, Hamburg, Antwerp or Le Havre, with 28–38 days at sea plus clearance and inland delivery.
 
+For stock that has to land before March, work back from the [Chinese New Year 2027 cutoffs](/blog/chinese-new-year-2027-toy-production-cutoffs/) before booking space.
+
 Importers need an **EORI number** and must file an **entry summary declaration under ICS2** for sea freight. Duty on toys is normally 0% under the EU tariff, but the classification still matters for electronic toys, games and accessories.
 
 VAT is charged at the rate of the country of import and is recoverable for VAT-registered businesses. For B2C parcels below the IOSS threshold, VAT can be collected at checkout through the marketplace; for B2B and larger consignments, it is handled at import.

@@ -75,6 +75,8 @@ For a detailed checklist, see [Amazon toy compliance before you launch an ASIN](
 
 Most full containers leave Ningbo or Shanghai for Los Angeles or Long Beach, with 18–25 days at sea and another 5–10 days for drayage and FBA receiving. East Coast routings take 30–35 days.
 
+If the delivery date falls before mid-March, plan around the [Chinese New Year 2027 production and shipping cutoffs](/blog/chinese-new-year-2027-toy-production-cutoffs/) before confirming the sailing.
+
 Duty is assessed on the customs value, normally the FOB or transaction value. Toys under HS 9503 usually carry a 0% MFN rate, but additional trade measures can apply to Chinese-origin goods. The rate also depends on whether the product is classified as a toy, an electronic article or a game. Ask your broker for the classification and the current additional duty before you commit to a retail price.
 
 There is no federal VAT. Sales tax is collected by states and, for marketplace sales, usually by the platform under facilitator laws. That means your pricing model should treat sales tax as a pass-through, not a cost.
