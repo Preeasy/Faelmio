@@ -122,3 +122,9 @@ For a first order or a market test, an existing mould is often the right commerc
 Tooling is a capital decision, not a sourcing detail. The cheapest quote is rarely the lowest total cost, and the most expensive quote is not automatically the safest. Compare scope, ownership and trial terms line by line — then negotiate the price.
 
 If you are still choosing a manufacturing partner, the checks in [how to verify a Chinese toy factory](/blog/verify-chinese-toy-factory/) apply before any tooling payment. For the full development sequence, see the [OEM toy manufacturing playbook](/blog/oem-toy-manufacturing-china/), and for the unit-cost side of the same decision, [why custom plush quotes differ by 3x](/blog/custom-plush-toy-pricing-differences/) shows how tooling and materials interact.
+
+## Related reference
+
+- [What MOQ means in toy sourcing](/glossary/moq/)
+- [CPC certificate explained](/glossary/cpc-certificate/)
+- [OEM plush toy program](/custom-toy-oem/plush-toys/)

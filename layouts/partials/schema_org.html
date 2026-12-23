@@ -79,6 +79,18 @@
     "hasDefinedTerm" $termItems
   ) }}
   {{- end }}
+  {{- if and .IsNode (in (slice "compare" "markets") .Section) }}
+  {{- $listItems := slice }}
+  {{- range $i, $p := .Pages }}
+    {{- $listItems = $listItems | append (dict "@type" "ListItem" "position" (add $i 1) "name" $p.Title "url" $p.Permalink) }}
+  {{- end }}
+  {{- $graph = $graph | append (dict
+    "@type" "ItemList"
+    "@id" (printf "%s#list" .Permalink)
+    "name" .Title
+    "itemListElement" $listItems
+  ) }}
+  {{- end }}
   {{- if and .IsPage (eq .Section "blog") }}
   {{- $graph = $graph | append (dict
     "@type" "BlogPosting"

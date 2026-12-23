@@ -136,3 +136,10 @@ Ask the lab to confirm the standard clauses covered before testing starts. If th
 Testing is one input into a larger file. The [EN71, ASTM F963 and GPSR guide](/blog/en71-astm-gpsr-toy-compliance/) explains which markets need which standard. For Amazon specifically, the [CPC certificate checklist](/blog/cpc-certificate-amazon-toys/) covers the document package that clears review. If your product has a battery or radio, the [RC and electronic toy compliance guide](/blog/rc-electronic-toys-compliance/) lists the additional tests before you book a lab.
 
 Budget testing into the tooling timeline, not after production. A USD 900 test that runs in week two is cheap; the same test run after the container is booked is the most expensive line in the project.
+
+## Related reference
+
+- [What AQL inspection means](/glossary/aql-inspection/)
+- [CPC certificate explained](/glossary/cpc-certificate/)
+- [GPSR obligations for importers](/glossary/gpsr/)
+- [EN71 vs ASTM F963](/compare/en71-vs-astm-f963/)

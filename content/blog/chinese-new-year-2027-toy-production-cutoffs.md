@@ -139,3 +139,9 @@ Two documents prevent most surprises: a written production schedule signed by th
 The production calendar only works if the commercial terms support it. If your deposit schedule is slow, read [payment terms with Chinese toy factories](/blog/toy-factory-payment-terms/) before you negotiate the dates. If you are shipping to Amazon, the [FBA first-leg consolidation guide](/blog/fba-first-leg-consolidation/) explains the inbound rules that cause rejections even when the vessel arrives on time. And if this is a new product, the [OEM toy manufacturing playbook](/blog/oem-toy-manufacturing-china/) covers the tooling and sampling weeks that must be added to this calendar.
 
 For buyers running a first order, the safest sequence is: confirm the factory with the checks in [how to verify a Chinese toy factory](/blog/verify-chinese-toy-factory/), approve the sample, book production before mid-December, and book freight in the same week. The calendar is unforgiving, but it is predictable — which means it can be planned.
+
+## Related reference
+
+- [DDP shipping explained](/glossary/ddp-shipping/)
+- [FOB Incoterm explained](/glossary/fob-incoterms/)
+- [FOB vs DDP comparison](/compare/fob-vs-ddp/)
