@@ -3,6 +3,11 @@
 > Toy sourcing, OEM manufacturing, compliance and import guides for B2B buyers.
 > Base URL: https://www.faelmio.com
 
+## Toy Sourcing and Import to the European Union
+https://www.faelmio.com/markets/europe/
+Importing toys into the EU: CE marking, EN71 testing, GPSR responsible person, EPR registration, EORI, VAT rates and marketplace requirements.
+Sections: Market snapshot; The EU compliance route; GPSR: what changed in practice; Country-level differences that block listings; Shipping, customs and VAT; Marketplace requirements; How Faelmio supports EU buyers; FAQ
+
 ## What Is AQL Inspection? Definition and Levels
 https://www.faelmio.com/glossary/aql-inspection/
 AQL inspection explained for toy importers: what the Acceptable Quality Limit means, how sample sizes and levels work, and which AQL to put into a PO.
@@ -71,7 +76,7 @@ Sections: What we manufacture; Materials and construction; Compliance and testin
 ## Toy Sourcing and Import to the United States
 https://www.faelmio.com/markets/united-states/
 Importing toys into the US: CPC and ASTM F963 testing, CPSIA, Section 301 tariffs, sea transit to LA and New York, and Amazon FBA labelling requirements.
-Sections: Market snapshot; The compliance route; Shipping, duty and VAT; Marketplace and retail requirements; How Faelmio supports US buyers; FAQ
+Sections: Market snapshot; The compliance route; Shipping, duty and VAT; Importer of record and customs bond; State rules that sit on top of federal law; De minimis and trade measures; Marketplace and retail requirements; How Faelmio supports US buyers; FAQ
 
 ## Toy Sourcing and Import to Germany
 https://www.faelmio.com/markets/germany/
@@ -100,7 +105,7 @@ Sections: Market snapshot; The compliance route; Testing and timing; Shipping, d
 
 ## Toy Sourcing and Import to Japan
 https://www.faelmio.com/markets/japan/
-Importing toys into Japan: ST Mark testing, PSE for electric toys, 10% consumption tax, short-sea transit, JAN codes and Japanese labelling requirements.
+Importing toys into Japan: ST Mark testing, PSE for mains adapters, 10% consumption tax, short-sea transit, JAN codes and Japanese labelling requirements.
 Sections: Market snapshot; The compliance route; ST testing in practice; Shipping, duty and tax; Marketplace and retail requirements; How Faelmio supports Japanese buyers; FAQ
 
 ## Chinese New Year 2027: Toy Production and Shipping Cutoffs

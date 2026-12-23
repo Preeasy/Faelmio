@@ -44,11 +44,12 @@ These market guides summarise what changes by destination: the certification rou
 
 | Market | Certification core | Duty reference | VAT / tax | Typical sea transit |
 |---|---|---|---|---|
+| [European Union](/markets/europe/) | CE, EN71, GPSR, packaging EPR | 0% on toys | 19–27% VAT | 28–38 days |
 | [United States](/markets/united-states/) | ASTM F963, CPSIA, CPC | 0% MFN on most HS 9503; additional tariffs may apply | State sales tax | 18–30 days to USWC |
 | [United Kingdom](/markets/united-kingdom/) | CE or UKCA, UK responsible person | 0% on toys | 20% VAT | 30–35 days |
 | [Germany](/markets/germany/) | CE, EN71, GPSR, EU responsible person | 0% on toys | 19% VAT | 28–35 days |
 | [France](/markets/france/) | CE, EN71, GPSR, Triman, EPR | 0% on toys | 20% VAT | 28–35 days |
-| [Japan](/markets/japan/) | ST Mark, PSE for electric toys | Usually 0% on toys | 10% consumption tax | 3–7 days |
+| [Japan](/markets/japan/) | ST Mark, PSE for mains adapters | Usually 0% on toys | 10% consumption tax | 3–7 days |
 | [South Korea](/markets/south-korea/) | KC certification | 0–8% depending on line and FTA | 10% VAT | 2–4 days |
 
 ## What these guides cover

@@ -34,6 +34,10 @@ faq:
     a: "Only if it names your product, your SKU and the correct importer, and the test reports are current and cover the same materials and factory. A CPC for a similar product is not valid for your shipment."
   - q: "What labelling is required on a US toy?"
     a: "Age grading, cautionary warnings where applicable, country of origin, importer or manufacturer identification, and a permanent tracking label on the product and packaging for children's items."
+  - q: "Do I need a customs bond to import toys?"
+    a: "Yes. The importer of record must hold a customs bond, either single-entry for a one-off shipment or continuous for recurring imports. Brokers quote both, and the amount depends on the duties and taxes expected."
+  - q: "Do state rules add requirements beyond CPSIA?"
+    a: "They can. California Proposition 65 warnings, state sales tax registration and some state chemical reporting programmes sit outside the CPC and are checked separately by marketplaces, retailers or state authorities."
 ---
 
 The United States is the largest single toy market and, for an online-first brand, the most predictable to enter: one federal consumer product framework, one certificate format, and a marketplace infrastructure that is well documented. The difficulty is not the regulation itself — it is producing a file that survives a customs query or an Amazon compliance review without delaying the launch.
@@ -77,6 +81,28 @@ There is no federal VAT. Sales tax is collected by states and, for marketplace s
 
 For a full cost model, see [toy landed cost: the 9 costs buyers forget](/blog/toy-landed-cost-calculation/).
 
+## Importer of record and customs bond
+
+The importer of record (IOR) is the party legally responsible for the entry. A US-based brand can act as its own IOR with an EIN and a customs bond; otherwise a broker or a third-party IOR service can file the entry, but the bond and the compliance responsibility still sit with the importer named on the entry.
+
+Two bond types are quoted in practice: a single-entry bond for a one-off shipment and a continuous bond for recurring imports. The amount is set from the duties and taxes expected, so ask the broker for both options before the first container.
+
+The IOR also determines whose name appears on the CPC and the prior notice documentation. Changing the IOR after production starts usually means reissuing the certificate and the label artwork.
+
+## State rules that sit on top of federal law
+
+Federal rules are only part of the file:
+
+- **California Proposition 65** requires a warning for listed chemicals above the applicable exposure level. Plastics, paints and soft PVC are the usual triggers.
+- **State sales tax** registration follows nexus rules; marketplace facilitator laws usually put collection on Amazon or Walmart, but direct-to-consumer sales may still need a permit.
+- **State chemical reporting** programmes can require additional disclosures for children's products, separate from CPSIA.
+
+These are not part of the CPC, but they surface later in marketplace reviews, retail vendor setup or a state enquiry. Confirm them with the importer's counsel before the listing goes live.
+
+## De minimis and trade measures
+
+Section 321 de minimis treatment and additional tariffs on Chinese-origin goods have changed repeatedly. Do not build a retail price on an assumed exemption; confirm the current rule, the HS classification and any additional duty with the broker for each shipment. The [FOB vs DDP comparison](/compare/fob-vs-ddp/) explains who carries that risk under each term.
+
 ## Marketplace and retail requirements
 
 Amazon US is the default channel for many importers, and its inbound rules are stricter than the port:
@@ -115,3 +141,11 @@ Only if it names your product, your SKU and the correct importer, and the test r
 ### What labelling is required on a US toy?
 
 Age grading, cautionary warnings where applicable, country of origin, importer or manufacturer identification, and a permanent tracking label on the product and packaging for children's items.
+
+### Do I need a customs bond to import toys?
+
+Yes. The importer of record must hold a customs bond, either single-entry for a one-off shipment or continuous for recurring imports. Brokers quote both, and the amount depends on the duties and taxes expected.
+
+### Do state rules add requirements beyond CPSIA?
+
+They can. California Proposition 65 warnings, state sales tax registration and some state chemical reporting programmes sit outside the CPC and are checked separately by marketplaces, retailers or state authorities.
