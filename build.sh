@@ -22,3 +22,8 @@ echo "==> Building site..."
 
 echo "==> Done! Output:"
 ls public/ | head -5
+
+# 站点直接发布仓库中的 public/：带指纹的 CSS/JS 新文件名被 .gitignore 忽略，
+# 不强制加入暂存区就会导致线上 HTML 引用到 404 的样式表。
+echo "==> Staging build output..."
+git add -f public
