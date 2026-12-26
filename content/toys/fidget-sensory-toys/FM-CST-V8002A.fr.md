@@ -120,7 +120,7 @@ faq:
     mousse PU reprend lentement sa forme. La peau de cire peut s''user progressivement après des pressions répétées ; c''est
     normal et cela fait partie de l''expérience sensorielle.'
 - q: Quel est le prix par lot ?
-  a: Le prix EXW est de USD 12.39 par lot pour 1 à 100 lots, USD 12.29 pour 100 à 500 lots et USD 12.19 pour 500 lots et plus.
+  a: Le prix FOB est de USD 12.39 par lot pour 1 à 100 lots, USD 12.29 pour 100 à 500 lots et USD 12.19 pour 500 lots et plus.
     Chaque lot contient 12 pièces.
 - q: Quelle est la quantité minimale de commande ?
   a: Le MOQ est de 1 lot (12 pièces) pour les articles en stock. Les couleurs, parfums ou visages personnalisés démarrent

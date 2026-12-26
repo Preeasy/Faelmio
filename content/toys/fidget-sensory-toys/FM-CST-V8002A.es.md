@@ -120,7 +120,7 @@ faq:
     núcleo de espuma PU recupera su forma lentamente. La piel de cera puede desgastarse gradualmente tras apretarla repetidamente;
     es normal y forma parte de la experiencia sensorial.
 - q: ¿Cuál es el precio por lote?
-  a: El precio EXW es USD 12.39 por lote de 1 a 100 lotes, USD 12.29 de 100 a 500 lotes y USD 12.19 para 500+ lotes. Cada
+  a: El precio FOB es USD 12.39 por lote de 1 a 100 lotes, USD 12.29 de 100 a 500 lotes y USD 12.19 para 500+ lotes. Cada
     lote contiene 12 piezas.
 - q: ¿Cuál es la cantidad mínima de pedido?
   a: El MOQ es de 1 lote (12 piezas) para artículos en stock. Los colores, aromas o caras personalizados parten de 1.000 piezas;

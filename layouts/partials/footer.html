@@ -51,7 +51,7 @@
     </div>
 
     {{- $res := slice }}
-    {{- range (slice "/quality-compliance/" "/shipping-logistics/" "/how-to-order/" "/glossary/" "/compare/" "/privacy/" "/terms/") }}
+    {{- range (slice "/quality-compliance/" "/pricing/" "/shipping-logistics/" "/how-to-order/" "/glossary/" "/compare/" "/privacy/" "/terms/") }}
       {{- with site.GetPage . }}
         {{- $res = $res | append (dict "p" . "key" $.RelPermalink) }}
       {{- end }}
@@ -67,6 +67,7 @@
         {{- range $res }}
         {{- $label := "" }}
         {{- if in .p.RelPermalink "quality-compliance" }}{{ $label = i18n "footer_quality" | default "Quality & compliance" }}
+        {{- else if in .p.RelPermalink "pricing" }}{{ $label = i18n "footer_pricing" | default "Costs & quotes" }}
         {{- else if in .p.RelPermalink "shipping-logistics" }}{{ $label = i18n "footer_shipping" | default "Shipping & logistics" }}
         {{- else if in .p.RelPermalink "how-to-order" }}{{ $label = i18n "footer_order" | default "How to order" }}
         {{- else if in .p.RelPermalink "glossary" }}{{ $label = i18n "footer_glossary" | default "Glossary" }}
@@ -91,10 +92,10 @@
   </div>
 
   <div class="footer-trust">
-    <div><strong>13 yrs</strong><span>{{ i18n "footer_t1" | default "Yiwu sourcing experience" }}</span></div>
+    <div><strong>Since 2012</strong><span>{{ i18n "footer_t1" | default "Yiwu sourcing experience" }}</span></div>
     <div><strong>AQL II</strong><span>{{ i18n "footer_t2" | default "Pre-shipment inspection" }}</span></div>
     <div><strong>DDP</strong><span>{{ i18n "footer_t3" | default "Door-to-door delivery" }}</span></div>
-    <div><strong>500 pcs</strong><span>{{ i18n "footer_t4" | default "Low MOQ for new brands" }}</span></div>
+    <div><strong>From 1 set</strong><span>{{ i18n "footer_t4" | default "Selected stock items; custom OEM by specification" }}</span></div>
   </div>
 
   <div class="footer-bottom">

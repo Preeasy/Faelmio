@@ -7,8 +7,8 @@ oem:
   eyebrow: "Custom Toy OEM"
   lede: "Bring your own toy line to life. We run design, tooling, sampling and mass production in Yiwu — one accountable partner from first sketch to delivered carton."
   facts:
-    - value: "From 100 pcs"
-      label: "Low MOQ"
+    - value: "Stock from 1 set"
+      label: "Custom MOQ by specification"
     - value: "AQL Level II"
       label: "On-site quality control"
     - value: "25–45 days"
@@ -36,6 +36,8 @@ oem:
 5. Goods consolidation with 15 days free warehouse storage
 6. OEM project management & sample tracking
 7. Global shipping & DDP door-to-door delivery
+
+See [sourcing costs and quotation scope](/pricing/) for the published inspection charges, free warehouse storage and the cost lines confirmed before an order.
 
 ## Compliance support
 

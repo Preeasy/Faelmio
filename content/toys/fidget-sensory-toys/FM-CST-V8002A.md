@@ -118,7 +118,7 @@ faq:
   a: The outer wax coating is slightly brittle, so it crackles and pops when you squeeze it, while the PU foam core slowly
     rebounds. The wax skin may wear gradually after repeated squeezing — that is normal and part of the sensory experience.
 - q: What is the price per set?
-  a: EXW pricing is USD 12.39 per set for 1–100 sets, USD 12.29 for 100–500 sets, and USD 12.19 for 500+ sets. Each set contains
+  a: FOB pricing is USD 12.39 per set for 1–100 sets, USD 12.29 for 100–500 sets, and USD 12.19 for 500+ sets. Each set contains
     12 pieces.
 - q: What is the minimum order quantity?
   a: MOQ is 1 set (12 pcs) for stock items. Custom colors, scents or faces start at 1,000 pcs; custom packaging starts at

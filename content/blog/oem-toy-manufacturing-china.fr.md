@@ -8,7 +8,7 @@ tags: ["OEM", "fabrication", "Chine", "usine"]
 
 Si vous avez déjà dessiné une idée de jouet sur papier en vous demandant comment la transformer en produit réel et vendable, la fabrication OEM en Chine est votre réponse. La production OEM (Original Equipment Manufacturer) de jouets à Yiwu et dans les régions voisines est devenue un écosystème précis et efficace, capable de faire passer votre concept d'un croquis à des conteneurs de produit fini en 3 à 6 mois.
 
-Ce guide parcourt chaque étape, avec des coûts, des délais et des pièges réels, tirés de 13 ans de gestion de projets OEM de jouets pour des acheteurs B2B du monde entier.
+Ce guide parcourt chaque étape, avec des coûts, des délais et des pièges réels observés dans la gestion de projets OEM de jouets pour des acheteurs B2B du monde entier depuis 2012.
 
 ## Ce que signifie OEM
 Dans l'industrie du jouet, OEM signifie que vous concevez ou spécifiez un produit, et qu'une usine le fabrique exclusivement pour vous. Contrairement à l'ODM (Original Design Manufacturer), où vous modifiez un design existant de l'usine, le véritable OEM part de zéro — votre dessin, votre moule, vos spécifications. C'est ainsi que des marques de distributeurs à succès comme Melissa & Doug, KidKraft et des milliers de vendeurs Amazon en marque privée ont développé leurs produits.

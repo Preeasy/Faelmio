@@ -61,6 +61,9 @@ You receive a quote sheet with:
 - Compliance scope and testing cost, quoted separately
 - Packaging options and their cost impact
 - Freight estimate if you want landed cost
+- Sourcing service scope and any service fee, shown separately
+
+See the [cost and quotation guide](/pricing/) for published inspection rates, free storage and the boundaries of each charge.
 
 We quote what we can actually deliver. If a target price is not achievable at your quantity, we say so and explain what would make it achievable.
 

@@ -4,13 +4,13 @@ seo_title: "Toy Compliance: CE, EN71, ASTM, CPC & AQL QC"
 description: "How Faelmio handles toy compliance for the US, EU, UK and Japan — CE, EN71, ASTM F963, CPSIA, CPC, GPSR, REACH — plus a three-stage AQL inspection process."
 layout: static-page
 eyebrow: "Quality & Compliance"
-updated: "2026-11-08"
+updated: "2026-12-26"
 facts:
   - value: "AQL II"
     label: "Inspection standard"
   - value: "3 stages"
     label: "Inline + pre-shipment + loading"
-  - value: "48h"
+  - value: "24–48h"
     label: "Report turnaround"
   - value: "5 markets"
     label: "US · EU · UK · JP · KR"
@@ -89,7 +89,7 @@ Any **critical defect** — sharp points, small parts hazards, banned substances
 - Shipping marks, barcode and FBA label verification
 - Container seal number recorded and photographed
 
-Every stage produces a signed report with photographs, sent to you within 48 hours of inspection.
+Every stage produces a signed report with photographs, sent to you within 24–48 hours of inspection.
 
 ## What counts as a defect
 

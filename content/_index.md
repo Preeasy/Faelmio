@@ -13,8 +13,9 @@ OEM development from concept and tooling through sampling and mass production; s
 
 ### What ships with the goods
 
-The documents each market requires — EN71 and CE for the EU, ASTM F963 and CPC for the US, ST for Japan, KC for Korea. MOQ typically starts at 500 pieces per SKU, and samples take 7–10 days.
+The documents each market requires — EN71 and CE for the EU, ASTM F963 and CPC for the US, ST for Japan, KC for Korea. Stock MOQ starts at 1 set or 10 pieces on selected SKUs; custom OEM MOQ depends on the design, materials and tooling. OEM samples take 7–10 days.
 
 - [Custom toy OEM](/custom-toy-oem/)
+- [Sourcing costs and quote scope](/pricing/)
 - [Market requirements](/markets/)
 - [Sourcing glossary](/glossary/)

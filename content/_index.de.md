@@ -4,12 +4,12 @@ description: "Faelmio ist Ihr Sourcing-Partner in Yiwu für Spielzeug: OEM-Ferti
 layout: static-page
 eyebrow: "Faelmio · Deutscher Markt"
 date: "2026-12-21"
-updated: "2026-12-21"
+updated: "2026-12-26"
 facts:
-  - value: "13 Jahre"
-    label: "Sourcing-Erfahrung in Yiwu"
-  - value: "500 Stk."
-    label: "MOQ für neue Marken"
+  - value: "Seit 2012"
+    label: "Spielzeugbeschaffung in Yiwu"
+  - value: "Ab 1 Set"
+    label: "MOQ ausgewählter Lagerartikel; OEM nach Spezifikation"
   - value: "AQL II"
     label: "Vorversandinspektion"
   - value: "DDP"

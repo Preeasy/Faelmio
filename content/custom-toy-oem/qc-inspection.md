@@ -20,4 +20,4 @@ For high-value or complex orders, our inspectors stay on-site during production:
 - Video reports with timestamped evidence
 
 ## Reporting
-All inspections produce a full PDF report with photos, defect grading and pass/fail determination — sent to you within 24 hours of completion.
+All inspections produce a full PDF report with photos, defect grading and pass/fail determination — sent to you within 24–48 hours of completion.
