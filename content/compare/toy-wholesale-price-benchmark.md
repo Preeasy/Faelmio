@@ -1,6 +1,6 @@
 ---
 title: "Toy Wholesale Price Benchmark: 14-SKU Catalogue Snapshot"
-seo_title: "Toy Wholesale Prices: 14 SKUs Reviewed | Faelmio"
+seo_title: "Toy Wholesale Prices: 14 SKUs Reviewed"
 description: "A transparent snapshot of Faelmio's 14-SKU catalogue: 7 publish numeric prices and 7 require quotes. See every price, unit, MOQ, Incoterm and source link."
 layout: static-page
 eyebrow: "Catalogue price benchmark"

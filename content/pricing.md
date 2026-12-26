@@ -1,6 +1,6 @@
 ---
 title: "Toy Sourcing Costs & Quotation Scope"
-seo_title: "Toy Sourcing Fees, QC & Inspection Costs | Faelmio"
+seo_title: "Toy Sourcing Fees, QC & Inspection Costs"
 description: "Published toy sourcing charges: USD 0 simple warehouse QC, professional inspection at USD 250/day in Zhejiang or USD 350/day in Guangdong, and 15 days free storage."
 layout: static-page
 eyebrow: "Costs & quotation scope"
