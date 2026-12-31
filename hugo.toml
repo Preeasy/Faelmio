@@ -11,6 +11,10 @@ enableInlineShortcodes = true
 paginate = 12
 paginatePath = "page"
 
+# Tag and category term pages carry no unique content and only dilute crawl
+# budget, so they are not generated. Their old URLs 301 to the relevant hub.
+disableKinds = ["taxonomy", "term"]
+
 [outputs]
 home = ["HTML", "RSS", "JSON"]
 page = ["HTML"]

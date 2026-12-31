@@ -1,15 +1,5 @@
 User-agent: *
 {{- if hugo.IsProduction | or (eq site.Params.env "production") }}
-Disallow: /tags/
-Disallow: /categories/
-Disallow: /es/tags/
-Disallow: /es/categories/
-Disallow: /ja/tags/
-Disallow: /ja/categories/
-Disallow: /fr/tags/
-Disallow: /fr/categories/
-Disallow: /ko/tags/
-Disallow: /ko/categories/
 Disallow: /*/page/
 Allow: /
 {{- else }}

@@ -1,3 +1,17 @@
+# Retired tag and category pages: no unique content, so they now point to the hub.
+/tags/*  /blog/  301
+/categories/*  /toys/  301
+/es/tags/*  /es/blog/  301
+/es/categories/*  /es/toys/  301
+/fr/tags/*  /fr/blog/  301
+/fr/categories/*  /fr/toys/  301
+/ja/tags/*  /ja/blog/  301
+/ja/categories/*  /ja/toys/  301
+/ko/tags/*  /ko/blog/  301
+/ko/categories/*  /ko/toys/  301
+/de/tags/*  /de/  301
+/de/categories/*  /de/  301
+
 /social/faelmio-og.jpg  /images/brand/og-default.jpg  301
 /toys/dolls-action-figures/posable-action-figure.webp  /images/toys/dolls-action-figures.webp  301
 /toys/educational-stem-toys/building-blocks-set.webp  /images/toys/educational-stem-toys.webp  301

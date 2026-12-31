@@ -18,7 +18,7 @@ echo "==> Updating git submodules..."
 git submodule update --init --recursive
 
 echo "==> Building site..."
-/tmp/hugo --gc --minify
+/tmp/hugo --gc --minify --cleanDestinationDir
 
 echo "==> Done! Output:"
 ls public/ | head -5

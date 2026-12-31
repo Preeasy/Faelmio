@@ -1,5 +1,5 @@
 ---
-title: "QC Inspection Services"
+title: "QC Inspection Services — AQL Level II & Factory Checks"
 description: "AQL Level II pre-shipment inspection and on-site factory QC by our local inspectors in China."
 ---
 Quality control is non-negotiable when importing toys from China. We offer two inspection modes to protect your brand.
