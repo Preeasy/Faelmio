@@ -73,7 +73,7 @@
   {{- $ogImage = cond (hasPrefix . "http") . (. | absURL) }}
   {{- $ogIsDefault = false }}
 {{- end }}
-{{- $locales := dict "en" "en_US" "es" "es_ES" "ja" "ja_JP" "fr" "fr_FR" "ko" "ko_KR" }}
+{{- $locales := dict "en" "en_US" "es" "es_ES" "ja" "ja_JP" "fr" "fr_FR" "ko" "ko_KR" "de" "de_DE" }}
 <meta property="og:type" content="{{ if and .IsPage (eq .Section "toys") }}product{{ else if .IsPage }}article{{ else }}website{{ end }}">
 {{- if and .IsPage (eq .Section "toys") }}
 {{- with .Params.price_low }}

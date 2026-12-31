@@ -12,7 +12,7 @@ Location: Yiwu International Trade City, Zhejiang, China
 Email: maxon@maxoncn.com
 Phone / WhatsApp: +86 182 5749 9725
 Website: https://www.faelmio.com
-Last updated: 2026-12-26
+Last updated: 2026-12-31
 
 ## At a glance
 
@@ -30,6 +30,8 @@ Last updated: 2026-12-26
 - Incoterms: EXW, FOB Ningbo/Yiwu, CIF, DDP
 - Shipping lanes: EU, UK, USA, Canada, Mexico, Brazil, Chile, Japan, Korea, Australia, UAE
 - Languages: English (default), Spanish (/es/), Japanese (/ja/), French (/fr/), Korean (/ko/), German (/de/)
+- Indexable URLs: 346 (en 85, es 63, fr 65, ja 65, ko 65, de 3). Tag and category archive
+  pages are intentionally not published; their old URLs return 301 to the relevant hub.
 
 ## Key pages
 
@@ -43,6 +45,19 @@ Last updated: 2026-12-26
 - About Faelmio: https://www.faelmio.com/about/
 - Sourcing blog: https://www.faelmio.com/blog/
 - Contact / request a quote: https://www.faelmio.com/contact/
+
+## Localized pages
+
+Service pages are fully translated, not machine stubs. Each localized page states the same
+facts, published charges and MOQs as the English original.
+
+- Costs & quotation scope: /es/pricing/ · /fr/pricing/ · /ja/pricing/ · /ko/pricing/
+- Quality & compliance: /es/quality-compliance/ · /fr/quality-compliance/ · /ja/quality-compliance/ · /ko/quality-compliance/
+- How to order: /es/how-to-order/ · /fr/how-to-order/ · /ja/how-to-order/ · /ko/how-to-order/
+- Custom OEM: /es/custom-toy-oem/ · /fr/custom-toy-oem/ · /ja/custom-toy-oem/ · /ko/custom-toy-oem/
+- German market guide: /de/markets/germany/
+
+Comparison guides and the sourcing glossary are currently English-only.
 
 ## Product catalogue
 
