@@ -22,6 +22,17 @@ hero_cta:
     style: "btn-secondary"
 cta_title: "Ready to start?"
 cta_sub: "Send a product photo, a sample or just a target price and quantity. You'll get costed options — product, tooling, compliance and freight — within 24 hours."
+faq:
+  - q: "What is the minimum order?"
+    a: "It depends on the product. Stock items start from 10 pcs on some SKUs; customized production typically starts at 500–1,000 pcs. Each product page states its own MOQ."
+  - q: "Can I order a single sample first?"
+    a: "Yes, and we recommend it. Sample cost is usually credited against the bulk order."
+  - q: "Do you work with new Amazon sellers?"
+    a: "Frequently. We handle CPC documentation, FNSKU labeling and FBA carton prep, which is usually the part new sellers cannot do themselves."
+  - q: "Can you source a product I found on Alibaba?"
+    a: "Yes — and we will tell you if the factory behind that listing is one we already work with, or if the quoted price looks unrealistic."
+  - q: "What if I need a product that doesn't exist yet?"
+    a: "That is the OEM process: concept, drawing, tooling, prototype, approval, production. The custom toy OEM page walks through each stage."
 ---
 
 ## The process, start to finish

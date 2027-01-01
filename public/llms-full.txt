@@ -18,10 +18,90 @@ https://www.faelmio.com/glossary/gpsr/
 GPSR explained for toy importers: the EU rule in force since 13 December 2024, the responsible person, traceability, and the technical file you must hold.
 Sections: What does GPSR require for a toy SKU?; Who is the EU responsible person?; How does GPSR sit alongside CE and EN 71?; FAQ
 
-## Toy Sourcing Glossary: AQL, FOB, DDP, MOQ, CPC and GPSR
+## Toy Sourcing Glossary: 22 Terms That Decide an Order
 https://www.faelmio.com/glossary/
-Plain-English definitions of the six terms that decide a toy order: AQL inspection, FOB, DDP, MOQ, CPC certificates and the EU GPSR, with buyer notes.
-Sections: What do the six terms mean?; In what order should you use them?; Which related guides go deeper?; FAQ
+Plain-English definitions of the 22 terms that decide a toy order — MOQ, FOB, EXW, CIF, DDP, AQL, CPC, CPSIA, EN 71, HS codes, payment terms and more.
+Sections: The terms that set your cost; The terms that move the goods; The terms that decide whether you can sell; The terms that decide who carries the risk; In what order should you use them?; Which related guides go deeper?
+
+## What Is EXW? Ex Works in Toy Sourcing
+https://www.faelmio.com/glossary/exw-incoterms/
+EXW explained for toy importers: where risk and cost pass to the buyer, why Chinese suppliers rarely quote Ex Works cleanly, and when EXW is the wrong term.
+Sections: Where does risk pass under EXW?; What EXW leaves out; When should a toy buyer use EXW?; How is EXW written into a purchase order?
+
+## What Is CIF? Cost, Insurance and Freight for Toys
+https://www.faelmio.com/glossary/cif-incoterms/
+CIF explained for toy buyers: what the seller pays, where risk actually passes, why the insurance is thin, and the destination charges CIF does not cover.
+Sections: Where does risk pass under CIF?; How much insurance does CIF require?; What CIF does not pay; Which term should a toy order use?
+
+## OEM vs ODM: What the Difference Means for a Toy Order
+https://www.faelmio.com/glossary/oem-vs-odm/
+OEM and ODM explained for toy brands: who owns the design and the tooling, how MOQ, cost and exclusivity differ, and which model fits a first product.
+Sections: Where does ownership sit in each model?; How does each model change cost and MOQ?; Which model fits which buyer?; What has to be written down?
+
+## Toy Tooling Cost: What a Mould Really Costs
+https://www.faelmio.com/glossary/tooling-cost/
+What toy tooling costs, what the mould fee does and does not include, who owns the steel afterwards, and how to avoid paying for a mould you cannot move.
+Sections: What does a mould fee include?; Tooling versus amortisation; How does tooling change the MOQ?; Five clauses that protect the mould; What else sits beside tooling?
+
+## Golden Sample: The Reference Every Toy Order Needs
+https://www.faelmio.com/glossary/golden-sample/
+What a golden sample is, what it must contain, who keeps a copy, and why an unsigned sample makes an AQL inspection impossible to enforce.
+Sections: What belongs in a golden sample set?; How is it used in production and inspection?; Why does an unsigned sample fail?; How does it interact with tooling and revisions?
+
+## What Is CPSIA? US Toy Rules and the CPC
+https://www.faelmio.com/glossary/cpsia/
+CPSIA explained for toy sellers: what the law covers, the lead and phthalate limits, the testing and certificate obligations, and the tracking label most brands forget.
+Sections: What does CPSIA actually cover?; Which test applies to which product?; What is the tracking label rule?; How does CPSIA interact with testing cost and timing?
+
+## EN 71 Explained: The EU Toy Safety Standard
+https://www.faelmio.com/glossary/en71/
+EN 71 explained for toy importers: what parts 1, 2 and 3 test, how the 19 migrated elements work, what CE marking means, and where EN 71 stops.
+Sections: What does each part test?; How does age grading change the test?; Where does EN 71 stop?; How do you brief a lab in one message?
+
+## ASTM F963: The US Toy Safety Standard
+https://www.faelmio.com/glossary/astm-f963/
+ASTM F963 explained for toy importers: what the standard tests, why F963-23 matters, how it sits under CPSIA, and what a complete US test file contains.
+Sections: What does F963 test?; Why the edition number matters; How F963 and CPSIA fit together; What does a US test package cost in time?; How to avoid the three common failures
+
+## HS Code and HTS: Why the Toy Code Decides Your Duty
+https://www.faelmio.com/glossary/hts-code/
+HS and HTS codes explained for toy importers: why toys sit under 9503, how a 6-digit code becomes a 10-digit tariff line, and what a wrong classification costs.
+Sections: Why do toys sit under 9503?; What does misclassification cost?; How do you brief a customs broker?; Where does the code appear on a toy order?
+
+## Freight Consolidation: Shipping Toys from Several Suppliers
+https://www.faelmio.com/glossary/freight-consolidation/
+How consolidation works when a toy order comes from three factories: what the warehouse does, how costs change, and the documents that keep one container traceable.
+Sections: Why do multi-supplier orders need a warehouse?; How does the cost actually change?; What are the risks?; How is it documented?; When is consolidation the wrong choice?
+
+## FBA Prep: Getting Toy Cartons Amazon-Ready
+https://www.faelmio.com/glossary/fba-prep/
+What Amazon FBA prep involves for toy shipments: FNSKU labelling, polybag and suffocation warnings, carton weight limits, and the mistakes that cause a rejected delivery.
+Sections: What does FBA prep actually involve?; Why prep at the warehouse rather than the factory?; Which mistakes cost the most?; What information does the prep team need?; How does prep fit into the order timeline?
+
+## Chargeback: When a Retailer Deducts from Your Invoice
+https://www.faelmio.com/glossary/chargeback/
+What a chargeback is in toy supply, the compliance failures that trigger deductions, and the evidence that gets one reversed before it eats your margin.
+Sections: What triggers a chargeback?; Why do toy orders get hit more often?; How do you prevent one?; How do you dispute one?; Where does this fit in the order process?
+
+## T/T Payment: Bank Transfer Terms for Toy Orders
+https://www.faelmio.com/glossary/tt-payment/
+Telegraphic transfer explained for toy buyers: how the 30/70 split works, what protects the balance, bank charges, and the one fraud check that matters most.
+Sections: What does 30/70 actually commit you to?; What clause should be in the purchase order?; What are the costs?; How does payment connect to the rest of the order?; The fraud check that matters
+
+## Letter of Credit: Bank Protection for Large Orders
+https://www.faelmio.com/glossary/letter-of-credit/
+How an L/C works on a toy order, what the banks actually check, the document errors that delay payment, and when the cost is worth it against T/T.
+Sections: Who takes the risk under an L/C?; What documents does a toy L/C usually require?; What does an L/C cost?; When should a toy buyer use one?; How do you avoid the classic mistakes?; Where does quality fit?
+
+## Lead Time: What Toy Buyers Should Actually Count
+https://www.faelmio.com/glossary/lead-time/
+Toy lead time explained: what starts the clock, why production time is not delivery time, and how to build a schedule that survives peak season and Chinese New Year.
+Sections: What are the five clocks?; Why is production time not delivery time?; What pushes a date out?; How do you build a schedule that holds?
+
+## Sample Fee: What a Toy Sample Costs and What It Buys
+https://www.faelmio.com/glossary/sample-fee/
+Toy sample fees explained: what a stock sample and a custom prototype cost, whether the fee is credited against the bulk order, and what to check before you approve.
+Sections: What does a sample cost?; Is the fee credited against the order?; What should a sample brief contain?; Why samples are the cheapest risk reduction
 
 ## What Is DDP Shipping? Delivered Duty Paid Explained
 https://www.faelmio.com/glossary/ddp-shipping/
@@ -193,6 +273,25 @@ https://www.faelmio.com/blog/tpr-vs-pu-vs-silicone-squishy/
 TPR, PU foam and silicone squishy toys look similar but differ in cost, rebound, smell, tearing and compliance. A side-by-side comparison for buyers specifying material.
 Sections: Quick comparison; TPR (thermoplastic rubber); PU foam (polyurethane); Silicone; The compliance angle; How to specify material in a PO; A decision shortcut
 
+## Squishy Toys Wholesale: A 2027 Buying Guide for Importers
+https://www.faelmio.com/blog/squishy-toys-wholesale-buying-guide/
+How the squishy toy category is structured in 2027: what sells, the real price bands per dozen, MOQ tiers for stock and custom, and the five checks that stop a bad lot.
+Sections: What actually sells; The price bands, honestly; MOQ, lead time and the first order; The five checks that stop a bad lot; Compliance in one paragraph; A worked landed-cost sketch
+
+## When a Squishy Goes Viral: Restocking Without Losing Money
+https://www.faelmio.com/blog/squishy-viral-demand-restocking/
+What to do when a fidget or squishy video takes off: the restock routes ranked by speed, when air freight is cheaper than a stockout, and how to avoid tooling on a trend.
+Sections: Understand the three clocks; Rank the routes by speed, not by price; Is air freight actually more expensive?; The cash-flow trap; What to do in the first 72 hours
+
+## Squishy Toys and IP: How to Avoid a Takedown Before It Happens
+https://www.faelmio.com/blog/squishy-toy-ip-takedown-risk/
+Where squishy toy designs run into copyright, trademark and design rights, the lookalike requests to refuse, and the file that protects you if a claim arrives.
+Sections: What rights apply to a squishy toy?; The requests to refuse; The clean route to a design; How to handle food and generic shapes; What to do if a claim arrives
+
+## What a Squishy Toy Set Really Costs: A Line-by-Line Breakdown
+https://www.faelmio.com/blog/squishy-toy-cost-breakdown/
+A worked cost breakdown for a 12-piece squishy set: goods, packaging, tooling, testing, inspection, freight and duty — and where the margin actually goes.
+Sections: Start with the goods; Add the one-time lines; Add freight, duty and delivery; Add the marketplace layer; The break-even question
 ## Pet Toy Export to the US: What Actually Applies
 https://www.faelmio.com/blog/pet-toy-us-export-requirements/
 Pet toys are not covered by CPSIA, which surprises most buyers. Here is what does apply — FDA feed rules for edible chews, state chemical laws, Amazon documentation, and labeling.

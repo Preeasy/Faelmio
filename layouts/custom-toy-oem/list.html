@@ -111,6 +111,26 @@
 </section>
 {{- end }}
 
+<!-- ==================== FAQ (AEO) ==================== -->
+{{- with .Params.faq }}
+<section class="pdp-faq oem-faq" id="faq">
+  <div class="container">
+    <header class="pdp-sec-head">
+      <p class="pdp-eyebrow">{{ i18n "pdp_faq_eyebrow" | default "Before you order" }}</p>
+      <h2>{{ i18n "pdp_faq" | default "Buyer questions" }}</h2>
+    </header>
+    <div class="pdp-faq-list">
+      {{- range . }}
+      <details>
+        <summary><h3>{{ .q }}</h3><span aria-hidden="true">+</span></summary>
+        <p>{{ .a }}</p>
+      </details>
+      {{- end }}
+    </div>
+  </div>
+</section>
+{{- end }}
+
 <!-- ==================== CTA ==================== -->
 <section class="cta-section">
   <div class="container">

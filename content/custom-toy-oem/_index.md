@@ -26,6 +26,19 @@ oem:
       desc: "100–500 pcs pilot batch for your final approval."
     - title: "Mass production & DDP"
       desc: "Bulk run, AQL Level II inspection, consolidation and door-to-door delivery."
+faq:
+  - q: "What is the minimum order for a custom toy?"
+    a: "Most custom runs start at 500–1,000 pcs, and a new mould usually needs 1,000–3,000 pcs to amortise the tooling. Stock designs start far lower — from a single set on some SKUs."
+  - q: "How long does a custom toy take from sketch to shipment?"
+    a: "Typically 25–45 days once the design and specification are fixed, with tooling the longest single step at four to six weeks. Sampling and testing sit inside that window."
+  - q: "Who owns the mould and the design?"
+    a: "You do, when the purchase order says so. We write tooling ownership, mould identification and transfer rights into the order, and sign an NDA before any drawing is shared."
+  - q: "Can you match a sample or a competitor product?"
+    a: "We can match construction, materials and function from a physical sample. We do not copy protected characters, artwork or patented mechanisms, and we will tell you when a design crosses that line."
+  - q: "What certifications can you supply with an OEM order?"
+    a: "CE and EN 71 for the EU, ASTM F963 and CPSIA with a CPC for the US, GPSR documentation, plus ST and KC support for Japan and Korea, all with AQL Level II inspection reports."
+  - q: "What does tooling cost?"
+    a: "A simple plastic mould is commonly a few thousand US dollars; our crispy squishy product mould is quoted at USD 2,500 and printed colour-box tooling at USD 500. Complex mechanisms cost more."
 ---
 ## What's included
 

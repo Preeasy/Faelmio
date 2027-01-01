@@ -22,6 +22,17 @@ hero_cta:
     style: "btn-secondary"
 cta_title: "Need a quote you can compare line by line?"
 cta_sub: "Send the product or sketch, target quantity, destination and customization requirements. We will separate product, service, inspection, compliance and freight costs where applicable."
+faq:
+  - q: "Is simple warehouse QC the same as AQL inspection?"
+    a: "No. Simple warehouse QC is listed at USD 0. A formal AQL inspection has a defined sampling plan, defect classification and report, and professional inspection is charged at the published day rate."
+  - q: "Do you publish one sourcing commission percentage?"
+    a: "No universal percentage is published. The written quotation states the sourcing scope and any service fee for your order separately, so you can see what is being charged before order confirmation."
+  - q: "Are samples, moulds and laboratory tests included in the product price?"
+    a: "Not by default. They depend on the product and are quoted separately unless your written quotation explicitly includes them."
+  - q: "Are catalogue prices final DDP prices?"
+    a: "No. Product pages identify an EXW or FOB reference basis where applicable. Freight, duty, tax and delivery are included only when the quotation says so, such as a DDP quote to a named destination."
+  - q: "Can inspection cost more than one day rate?"
+    a: "Yes, if the agreed scope requires multiple inspector-days or locations. The total depends on the inspection plan and is confirmed in the quotation."
 ---
 
 ## Published charges, before you enquire

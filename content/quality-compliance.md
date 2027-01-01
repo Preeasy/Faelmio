@@ -22,6 +22,17 @@ hero_cta:
     style: "btn-secondary"
 cta_title: "Need the test report for a specific SKU?"
 cta_sub: "Tell us the product or SKU you're evaluating. We send the actual certificate, test report and packaging artwork for that item — not a generic brochure."
+faq:
+  - q: "Do you provide a CPC for Amazon?"
+    a: "Yes. For US-bound children's products we arrange CPSIA testing through an accredited lab and issue the Children's Product Certificate, naming the manufacturer, the testing lab and the applicable regulations."
+  - q: "Can I use your test report for my own brand?"
+    a: "Test reports are issued against the product and the factory of manufacture. The report remains valid as long as the product, materials and factory are unchanged, which we confirm per project before you list."
+  - q: "Who pays for testing?"
+    a: "Testing is quoted separately from the product price, based on the test package your market requires. It is a one-time cost per product and factory combination, not per order."
+  - q: "How long does compliance take?"
+    a: "Typical turnaround is 5–10 working days for standard toy test packages. Battery products or products requiring EMC testing take longer, so the window is built into the production timeline."
+  - q: "What happens if an inspection fails?"
+    a: "The lot goes back for rework or replacement at the factory's cost, and we re-inspect before shipping. The balance is not released to the factory until the pre-shipment inspection passes."
 ---
 
 ## What every buyer needs before the first order

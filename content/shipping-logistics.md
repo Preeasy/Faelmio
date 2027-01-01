@@ -22,6 +22,17 @@ hero_cta:
     style: "btn-secondary"
 cta_title: "Need a door-to-door price?"
 cta_sub: "Send your carton count, weight and destination postcode or FBA warehouse code. We reply with a full landed cost — freight, duty estimate and delivery — within 24 hours."
+faq:
+  - q: "Can you ship less than a container?"
+    a: "Yes. LCL from 1 CBM, and courier for samples. There is no minimum container requirement."
+  - q: "Who handles customs clearance?"
+    a: "Under DDP we handle it end to end. Under FOB or EXW, your forwarder clears the goods and we supply the export documents."
+  - q: "Do you ship to Amazon FBA directly?"
+    a: "Yes, including appointment booking where the marketplace requires it. Send the warehouse code and shipping plan and we prepare cartons to spec."
+  - q: "What if the goods arrive damaged?"
+    a: "We photograph and record the container seal at loading, which establishes condition at dispatch. If damage occurs in transit, that record supports the insurance claim."
+  - q: "Can I combine toys with non-toy products?"
+    a: "Usually yes, provided the combined shipment clears the same customs requirements. Tell us the mix and we will confirm before quoting."
 ---
 
 ## Why shipping decides your margin

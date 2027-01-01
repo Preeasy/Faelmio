@@ -84,3 +84,5 @@ Add a golden sample signed by both parties and a clause that production must mat
 - **Any product where a customer might complain about smell** → skip PU entirely.
 
 If you are unsure, order the same design in two materials at sample stage. The USD 30–60 in samples is the cheapest market research available, and the difference in hand feel will settle the question faster than any specification sheet.
+
+For the commercial side of the same decision, read the [squishy toy wholesale buying guide](/blog/squishy-toys-wholesale-buying-guide/) and the [line-by-line cost breakdown](/blog/squishy-toy-cost-breakdown/).
