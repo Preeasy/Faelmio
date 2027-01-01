@@ -45,7 +45,7 @@
   {{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $crumbs) }}
   {{- end }}
   {{- if and .IsPage (eq .Section "glossary") }}
-  {{- $termSet := dict "@type" "DefinedTermSet" "name" "Toy Sourcing Glossary" "url" (absURL "/glossary/") }}
+  {{- $termSet := dict "@type" "DefinedTermSet" "name" (i18n "glossary_termset" | default "Toy Sourcing Glossary") "url" (absLangURL "/glossary/") }}
   {{- $graph = $graph | append (dict
     "@type" "DefinedTerm"
     "@id" (printf "%s#term" .Permalink)
@@ -75,7 +75,7 @@
   {{- $graph = $graph | append (dict
     "@type" "DefinedTermSet"
     "@id" (printf "%s#termset" .Permalink)
-    "name" "Toy Sourcing Glossary"
+    "name" (i18n "glossary_termset" | default "Toy Sourcing Glossary")
     "url" .Permalink
     "hasDefinedTerm" $termItems
   ) }}

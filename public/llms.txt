@@ -30,7 +30,7 @@ Last updated: 2027-01-01
 - Incoterms: EXW, FOB Ningbo/Yiwu, CIF, DDP
 - Shipping lanes: EU, UK, USA, Canada, Mexico, Brazil, Chile, Japan, Korea, Australia, UAE
 - Languages: English (default), Spanish (/es/), Japanese (/ja/), French (/fr/), Korean (/ko/), German (/de/)
-- Indexable URLs: 366 (en 105, es 63, fr 65, ja 65, ko 65, de 3). Tag and category archive
+- Indexable URLs: 394 (en 105, es 70, fr 72, ja 72, ko 72, de 3). Tag and category archive
   pages are intentionally not published; their old URLs return 301 to the relevant hub.
 
 ## Key pages
@@ -57,7 +57,11 @@ facts, published charges and MOQs as the English original.
 - Custom OEM: /es/custom-toy-oem/ · /fr/custom-toy-oem/ · /ja/custom-toy-oem/ · /ko/custom-toy-oem/
 - German market guide: /de/markets/germany/
 
-Comparison guides and the sourcing glossary are currently English-only.
+Comparison guides remain English-only. The sourcing glossary is English in full (22 terms),
+with the six most-used terms also published in Spanish, French, Japanese and Korean:
+- Glossary index: /glossary/ · /es/glossary/ · /fr/glossary/ · /ja/glossary/ · /ko/glossary/
+- Translated terms (MOQ, FOB, DDP, AQL, CPC, EN 71): /es/glossary/moq/ · /fr/glossary/moq/
+  · /ja/glossary/moq/ · /ko/glossary/moq/ (same path pattern for the other five)
 
 ## Product catalogue
 
