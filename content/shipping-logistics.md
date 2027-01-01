@@ -60,22 +60,22 @@ Sea freight from Ningbo / Shanghai, port to port, excluding customs clearance an
 
 | Destination | Port | Transit time |
 |---|---|---|
-| USA West Coast | Los Angeles / Long Beach | 14 – 20 days |
-| USA East Coast | New York / Savannah | 28 – 36 days |
-| Canada | Vancouver | 16 – 22 days |
-| UK | Felixstowe / Southampton | 30 – 38 days |
+| [USA West Coast](/markets/united-states/) | Los Angeles / Long Beach | 14 – 20 days |
+| [USA East Coast](/markets/united-states/) | New York / Savannah | 28 – 36 days |
+| [Canada](/markets/canada/) | Vancouver | 16 – 22 days |
+| [UK](/markets/united-kingdom/) | Felixstowe / Southampton | 30 – 38 days |
 | Netherlands | Rotterdam | 30 – 36 days |
-| Germany | Hamburg | 32 – 38 days |
+| [Germany](/markets/germany/) | Hamburg | 32 – 38 days |
 | Spain | Valencia / Barcelona | 30 – 36 days |
-| France | Le Havre / Marseille | 30 – 37 days |
-| Japan | Tokyo / Osaka | 4 – 8 days |
-| South Korea | Busan | 3 – 6 days |
-| Mexico | Manzanillo | 20 – 26 days |
-| Brazil | Santos | 35 – 45 days |
-| Australia | Sydney / Melbourne | 16 – 24 days |
-| UAE | Jebel Ali | 18 – 24 days |
+| [France](/markets/france/) | Le Havre / Marseille | 30 – 37 days |
+| [Japan](/markets/japan/) | Tokyo / Osaka | 4 – 8 days |
+| [South Korea](/markets/south-korea/) | Busan | 3 – 6 days |
+| [Mexico](/markets/mexico/) | Manzanillo | 20 – 26 days |
+| [Brazil](/markets/brazil/) | Santos | 35 – 45 days |
+| [Australia](/markets/australia/) | Sydney / Melbourne | 16 – 24 days |
+| [UAE](/markets/united-arab-emirates/) | Jebel Ali | 18 – 24 days |
 
-Add 3–7 days for customs clearance at destination, plus inland transport. Actual transit varies with carrier, season and congestion — we confirm the sailing schedule when booking rather than quoting from a static table.
+Add 3–7 days for customs clearance at destination, plus inland transport. Actual transit varies with carrier, season and congestion — we confirm the sailing schedule when booking rather than quoting from a static table. Each destination page in the [market guides](/markets/) covers the certification, duty and labelling that goes with the lane.
 
 ### Other modes
 

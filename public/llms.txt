@@ -30,7 +30,7 @@ Last updated: 2027-01-01
 - Incoterms: EXW, FOB Ningbo/Yiwu, CIF, DDP
 - Shipping lanes: EU, UK, USA, Canada, Mexico, Brazil, Chile, Japan, Korea, Australia, UAE
 - Languages: English (default), Spanish (/es/), Japanese (/ja/), French (/fr/), Korean (/ko/), German (/de/)
-- Indexable URLs: 394 (en 105, es 70, fr 72, ja 72, ko 72, de 3). Tag and category archive
+- Indexable URLs: 399 (en 110, es 70, fr 72, ja 72, ko 72, de 3). Tag and category archive
   pages are intentionally not published; their old URLs return 301 to the relevant hub.
 
 ## Key pages
@@ -223,7 +223,8 @@ apply to a real toy order.
 
 ## Market guides
 
-- Toy import markets overview (US, UK, Germany, France, Japan, Korea):
+- Toy import markets overview (11 country guides, spanning the US, EU, UK, Japan, Korea,
+  Canada, Australia, Mexico, Brazil and the UAE):
   https://www.faelmio.com/markets/
 - United States: CPC, ASTM F963, CPSIA, Section 301, Amazon FBA:
   https://www.faelmio.com/markets/united-states/
@@ -243,6 +244,16 @@ apply to a real toy order.
   https://www.faelmio.com/markets/japan/
 - South Korea: KC certification, 10% VAT, Korea-China FTA, Coupang:
   https://www.faelmio.com/markets/south-korea/
+- Canada: CCPSA, Toys Regulations, bilingual English and French labels, CARM, GST/HST:
+  https://www.faelmio.com/markets/canada/
+- Australia: AS/NZS ISO 8124, 36-month mandatory standard, button battery rules, ChAFTA, GST:
+  https://www.faelmio.com/markets/australia/
+- Mexico: NOM-015 labelling, NOM certification, pedimento, padrón de importadores, IVA, Mercado Libre:
+  https://www.faelmio.com/markets/mexico/
+- Brazil: INMETRO certification, ANATEL, ABNT NBR NM 300, import tax stack, ICMS, Mercado Livre:
+  https://www.faelmio.com/markets/brazil/
+- United Arab Emirates: ECAS certificate, G-Mark, Arabic labelling, 5% duty, 5% VAT, Amazon.ae:
+  https://www.faelmio.com/markets/united-arab-emirates/
 
 ## Policies and languages
 

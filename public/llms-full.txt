@@ -193,6 +193,31 @@ https://www.faelmio.com/markets/japan/
 Importing toys into Japan: ST Mark testing, PSE for mains adapters, 10% consumption tax, short-sea transit, JAN codes and Japanese labelling requirements.
 Sections: Market snapshot; The compliance route; ST testing in practice; Shipping, duty and tax; Marketplace and retail requirements; How Faelmio supports Japanese buyers; FAQ
 
+## Toy Sourcing and Import to Canada
+https://www.faelmio.com/markets/canada/
+Importing toys into Canada: CCPSA and Toys Regulations SOR/2011-17, phthalates and coating rules, bilingual English and French labelling, CBSA entry with CARM, GST/HST and Amazon.ca.
+Sections: Market snapshot; The compliance route; What Health Canada actually checks; Labelling in two languages; Shipping, duty and tax; Importer of record and recalls; Marketplace and retail requirements; How Faelmio supports Canadian buyers; FAQ
+
+## Toy Sourcing and Import to Australia
+https://www.faelmio.com/markets/australia/
+Importing toys into Australia: the mandatory standard for toys up to 36 months, AS/NZS ISO 8124 testing, button battery rules, RCM for electrical toys, 5% duty, GST and Amazon.com.au.
+Sections: Market snapshot; The compliance route; Testing in practice; Button batteries: the requirement that catches light-up toys; Shipping, duty and GST; Biosecurity and packaging materials; Marketplace and retail requirements; How Faelmio supports Australian buyers; FAQ
+
+## Toy Sourcing and Import to Mexico
+https://www.faelmio.com/markets/mexico/
+Importing toys into Mexico: NOM-015-SCFI commercial labelling, NOM heavy metal limits, NOM certificates before customs, pedimento clearance, padrón de importadores, IVA and Mercado Libre.
+Sections: Market snapshot; The compliance route; Labelling in practice; Shipping and customs; Duty, IVA and the real landed cost; Marketplace and retail requirements; How Faelmio supports Mexican buyers; FAQ
+
+## Toy Sourcing and Import to Brazil
+https://www.faelmio.com/markets/brazil/
+Importing toys into Brazil: compulsory INMETRO certification, ABNT NBR NM 300 testing, ANATEL for radio toys, Portuguese labelling, the import tax stack, ICMS and Mercado Livre.
+Sections: Market snapshot; The compliance route; What the certificate involves in practice; Tax stack and landed cost; Shipping and port reality; Marketplace and retail requirements; How Faelmio supports Brazilian buyers; FAQ
+
+## Toy Sourcing and Import to the United Arab Emirates
+https://www.faelmio.com/markets/united-arab-emirates/
+Importing toys into the UAE: ECAS conformity certificate, GSO toy standards, G-Mark for electrical toys, Arabic labelling, 5% duty, 5% VAT, Jebel Ali and Amazon.ae.
+Sections: Market snapshot; The compliance route; Electrical toys and the G-Mark; Arabic labelling and packaging; Shipping, duty and VAT; Seasonality and the retail calendar; Marketplace and retail requirements; How Faelmio supports Gulf buyers; FAQ
+
 ## Chinese New Year 2027: Toy Production and Shipping Cutoffs
 https://www.faelmio.com/blog/chinese-new-year-2027-toy-production-cutoffs/
 Chinese New Year falls on 6 February 2027. What the factory shutdown actually looks like, the cargo cutoffs for sea, LCL, rail and air, and a reverse-planned schedule that avoids a March stockout.
